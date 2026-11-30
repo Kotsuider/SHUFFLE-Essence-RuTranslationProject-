@@ -1,0 +1,57 @@
+# Оригинальные архивы и исполняемые файлы игры.
+/*.lpk
+/*.LPK
+/*.exe
+/*.EXE
+/*.dll
+/*.DLL
+/READ_ME.TXT
+
+# UIF и Locale Emulator нужны для запуска перевода.
+!/winmm.dll
+!/LoaderDll.dll
+!/LocaleEmulator.dll
+
+# Распакованные сценарии и старые копии.
+/Scr/
+/NE/
+
+# Из рабочего комплекта публикуем инструменты и описание зависимостей.
+/port_work/*
+!/port_work/tools/
+!/port_work/TOOLS.md
+!/port_work/ru_f_translate.py
+!/port_work/speaker_names.json
+!/port_work/ui_strings.json
+!/port_work/scene_titles.json
+!/port_work/data/
+/port_work/data/*
+!/port_work/data/additional_jp_strings.json
+/port_work/tools/*
+!/port_work/tools/build_port.py
+!/port_work/tools/build_tl_tables.py
+!/port_work/tools/project.py
+
+# Пользовательские настройки и сохранения.
+/USER.CFG
+/savedata/
+/SaveData/
+/save/
+/Save/
+
+# Кэш, журналы и временные файлы редакторов.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Все файлы подмены UIF публикуются, независимо от расширения.
+!/patch/
+!/patch/**

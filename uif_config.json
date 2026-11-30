@@ -1,0 +1,58 @@
+{
+  "injector": {
+    "enable": true,
+    "target_module": "SHFL_EP.exe",
+    "print_loaded_modules": true
+  },
+
+    "locale_emulator": {
+      "enable": true,
+      "codepage": 932,
+      "locale": 1041,
+      "charset": 128,
+      "timezone": "Tokyo Standard Time",
+      "wait_for_exit": false
+    },
+  
+    "allocate_console": false,
+	"file_monitor": {
+    "enable": true,
+    "log_all": true,
+    "actions": [
+      {
+        "pattern": "^(?:.*[\\\\/])?([a-zA-Z0-9_]+\\.(?:SOB|sob|_bp))$",
+        "redirect": "patch/$1"
+      }
+    ]
+    },
+
+    "character_substitution": {
+      "enable": true,
+      "source_characters": "><+'#^/_~*",
+      "target_characters": "ÓÕ¹²É-É$&Ó"
+    },
+
+    "font_manager": {
+      "enable": true,
+      "resource_files": [
+        "OUCTSfontD1r1.ttf"
+      ],
+      "spoof_enumeration": {
+        "enable": true,
+        "filter_pitch_and_family": 1,
+        "filter_charset": 1,
+        "spoof_charset": 128
+      },
+      "spoof_creation": {
+        "enable": true,
+        "override_face": "OUCTSfontD1r1",
+        "override_charset": 0
+      }
+    },
+
+    "window_manager": {
+    "enable": true,
+    "overwrite_title": "Шафл! ",
+    "process_existing_windows": true
+  }
+}
