@@ -148,6 +148,25 @@ def encode_ui_text(text: str, encoding: str) -> bytes:
     return b''.join(out)
 
 
+def local_data_refs(buf: bytes, base: int) -> dict[int, list[int]]:
+    """Return local data offsets and the relocation fields that reference them."""
+    cursor = 8
+    # The first four relocation groups refer to engine symbols or shared code.
+    for _ in range(4):
+        count, = struct.unpack_from('<I', buf, cursor)
+        cursor += 4 + 8 * count
+    count, = struct.unpack_from('<I', buf, cursor)
+    if cursor + 4 + 8 * count != base - 12:
+        raise ValueError('Invalid SOB relocation tables')
+    code_size, data_end = struct.unpack_from('<II', buf, base - 8)
+    refs = {}
+    for field in range(cursor + 8, base - 12, 8):
+        target, = struct.unpack_from('<I', buf, field)
+        if code_size <= target < data_end:
+            refs.setdefault(target, []).append(field)
+    return refs
+
+
 def apply_ui_strings(encoding: str = 'ru_f'):
     if not EXTRA_JP_PATH.exists():
         return 0, 0
@@ -174,13 +193,11 @@ def apply_ui_strings(encoding: str = 'ru_f'):
         if buf[:4] not in (b'SOB0', b'SOB2'):
             continue
         base = struct.unpack_from('<I', buf, 4)[0] + 0x10
+        data_refs = local_data_refs(buf, base)
         changed = False
         for r in rows:
             rel_old = r['text_offset'] - base
-            if rel_old < 0:
-                continue
-            pat = struct.pack('<I', rel_old)
-            refs = [i for i in range(0x10, min(base, len(buf)) - 3, 4) if buf[i:i + 4] == pat]
+            refs = data_refs.pop(rel_old, [])
             if not refs:
                 continue
             new_off = len(buf)
@@ -227,6 +244,8 @@ def build_sob_scripts(encoding: str = 'ru_f'):
             continue
 
         buf = bytearray(sob_path.read_bytes())
+        base = struct.unpack_from('<I', buf, 4)[0] + 0x10
+        data_refs = local_data_refs(buf, base)
 
         # Group choice candidates by record_offset
         choice_groups = {}
@@ -254,8 +273,8 @@ def build_sob_scripts(encoding: str = 'ru_f'):
             buf.extend(text_bytes)
             buf.append(0x00)
 
-            rel_off = new_rec_off - meta['base']
-            for ptr_off in meta['pointer_refs']:
+            rel_off = new_rec_off - base
+            for ptr_off in data_refs.get(meta['record_offset'] - base, ()):
                 struct.pack_into('<I', buf, ptr_off, rel_off)
             updated_rows += 1
 
@@ -272,13 +291,12 @@ def build_sob_scripts(encoding: str = 'ru_f'):
                 buf.append(0x00)
             buf.append(0x00)
 
-            rel_off = new_rec_off - first_meta['base']
-            for ptr_off in first_meta['pointer_refs']:
+            rel_off = new_rec_off - base
+            for ptr_off in data_refs.get(rec_off - base, ()):
                 struct.pack_into('<I', buf, ptr_off, rel_off)
             updated_choices += len(opts)
 
         # Update len1 at (base - 4) so the engine knows the expanded data chunk size
-        base = mk_rows[0] and metadata[mk_rows[0][0]]['base']
         struct.pack_into('<I', buf, base - 4, len(buf) - base)
 
         sob_path.write_bytes(buf)
