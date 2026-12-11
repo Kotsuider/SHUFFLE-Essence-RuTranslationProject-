@@ -22,6 +22,10 @@
       {
         "pattern": "^(?:.*[\\\\/])?([a-zA-Z0-9_]+\\.(?:SOB|sob|_bp))$",
         "redirect": "patch/$1"
+      },
+      {
+        "pattern": "^(?:.*[\\\\/])?([Cc][Ll]_(?:[Dd][012]|[Dd][Aa][Yy][012]|[Mm][012]|[Ww][02])\\.[Ee][Ll][Gg])$",
+        "redirect": "patch/$1"
       }
     ]
     },
