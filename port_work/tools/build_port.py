@@ -281,10 +281,12 @@ def build_sob_scripts(encoding: str = 'ru_f'):
         # Append translated choice blocks
         for rec_off, opts in choice_groups.items():
             opts.sort(key=lambda x: x[0]['option_index'])
-            first_meta = opts[0][0]
+            header = buf[rec_off:rec_off + 5]
+            option_count, = struct.unpack_from('<H', header, 3)
+            if [meta['option_index'] for meta, _ in opts] != list(range(option_count)):
+                raise ValueError(f'Incomplete choice block in {stem} at {rec_off:#x}')
             new_rec_off = len(buf)
-            buf.extend(b'\x00\x00\x00')
-            buf.extend(struct.pack('<H', first_meta['option_count']))
+            buf.extend(header)
             for _, opt_bytes in opts:
                 buf.extend(struct.pack('<H', len(opt_bytes) + 3))
                 buf.extend(opt_bytes)
