@@ -57,3 +57,4 @@ Desktop.ini
 !/patch/**
 /SYS
 /re_SYS
+!shfl_ui_ru.dll
