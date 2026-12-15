@@ -42,7 +42,7 @@
     "font_manager": {
       "enable": true,
       "resource_files": [
-        "OUCTSfontD1r1.ttf"
+        "OUCTSfontM1.ttf"
       ],
       "spoof_enumeration": {
         "enable": true,
@@ -52,7 +52,7 @@
       },
       "spoof_creation": {
         "enable": true,
-        "override_face": "OUCTSfontD1r1",
+        "override_face": "OUCTSfontM1",
         "override_charset": 0
       }
     },
