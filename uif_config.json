@@ -2,7 +2,10 @@
   "injector": {
     "enable": true,
     "target_module": "SHFL_EP.exe",
-    "print_loaded_modules": true
+    "print_loaded_modules": true,
+    "load_modules": [
+      "shfl_ui_ru.dll"
+    ]
   },
 
     "locale_emulator": {
@@ -20,15 +23,11 @@
     "log_all": true,
     "actions": [
       {
-        "pattern": "^(?:.*[\\\\/])?([a-zA-Z0-9_]+\\.(?:SOB|sob|_bp))$",
+        "pattern": "^(?:.*[\\\\/])?([a-zA-Z0-9_]+\\.(?:SOB|sob|_bp|DAT|dat))$",
         "redirect": "patch/$1"
       },
       {
-        "pattern": "^(?:.*[\\\\/])?([Cc][Ll]_(?:[Dd][012]|[Dd][Aa][Yy][012]|[Mm][012]|[Ww][02])\\.[Ee][Ll][Gg])$",
-        "redirect": "patch/$1"
-      },
-      {
-        "pattern": "^(?:.*[\\\\/])?([Dd][Aa][Yy]_(?:[Mm]0[6-9]|[Ww](?:00|[1-6][01]))\\.[Ee][Ll][Gg])$",
+        "pattern": "^(?:.*[\\\\/])?([A-Za-z0-9_ ]+\\.(?:[Ee][Ll][Gg]|[Gg][Mm][Pp]))$",
         "redirect": "patch/$1"
       }
     ]
