@@ -3955,8 +3955,13 @@
     },
     {
       "path": "shfl_ui_ru.dll",
-      "sha256": "19cebc3280888a29e43e516bed695b6b46aed9bfe4ebb1a27f5164dafdbc95f4",
-      "size": 30720
+      "sha256": "753648d39d3aa50f8f79cc4c15be8b77c8e28adab409312703f21b7d8762f679",
+      "size": 66048
+    },
+    {
+      "path": "uif_config.json",
+      "sha256": "130441da3ac82e8dd2ae7f7af954bd8981df7d4e88b857c6bd3a5d84e9fc5d48",
+      "size": 1500
     }
   ]
 }

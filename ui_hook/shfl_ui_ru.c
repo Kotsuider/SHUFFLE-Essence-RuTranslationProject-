@@ -6,6 +6,8 @@
 #include <wchar.h>
 #include <string.h>
 
+void InstallPortableSaves(HMODULE exe);
+
 typedef struct {
     const wchar_t* jp;
     const wchar_t* ru;
@@ -478,6 +480,7 @@ static LRESULT CALLBACK CallWndProcHook(int nCode, WPARAM wParam, LPARAM lParam)
 static void InstallHooks(void) {
     HMODULE hExe = GetModuleHandleW(NULL);
     if (hExe) {
+        InstallPortableSaves(hExe);
         Real_SetWindowTextA  = (PFN_SetWindowTextA)HookIAT(hExe, "USER32.dll", "SetWindowTextA", (void*)Hook_SetWindowTextA);
         Real_SetDlgItemTextA = (PFN_SetDlgItemTextA)HookIAT(hExe, "USER32.dll", "SetDlgItemTextA", (void*)Hook_SetDlgItemTextA);
         Real_SendMessageA    = (PFN_SendMessageA)HookIAT(hExe, "USER32.dll", "SendMessageA", (void*)Hook_SendMessageA);

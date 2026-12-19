@@ -23,7 +23,7 @@
     "log_all": true,
     "actions": [
       {
-        "pattern": "^(?:.*[\\\\/])?([a-zA-Z0-9_]+\\.(?:SOB|sob|_bp|DAT|dat))$",
+        "pattern": "^(?!(?:.*[\\\\/])?[Ss][Aa][Vv][Ee][Dd][Aa][Tt][Aa][\\\\/])(?:.*[\\\\/])?([a-zA-Z0-9_]+\\.(?:SOB|sob|_bp|DAT|dat))$",
         "redirect": "patch/$1"
       },
       {

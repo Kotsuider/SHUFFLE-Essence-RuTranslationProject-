@@ -6,3 +6,4 @@
 /.nashaversija/backup/
 /.nashaversija/work/
 !/shfl_ui_ru.dll
+!/uif_config.json
