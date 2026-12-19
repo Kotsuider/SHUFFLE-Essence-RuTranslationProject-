@@ -1,6 +1,6 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-12-19T12:44:21.964Z",
+  "generated_at": "2026-12-19T14:06:53.558Z",
   "version": "1.0.0",
   "files": [
     {
@@ -3779,6 +3779,11 @@
       "size": 120991
     },
     {
+      "path": "patch/t1_logo2.elg",
+      "sha256": "49459f08d69939d5678bf3c83011f9b90b6816cd98bd4cb509a7b86a19deb06c",
+      "size": 183887
+    },
+    {
       "path": "patch/t1_music.elg",
       "sha256": "fee4c27cff0f678d3961b9b39615d690a18d58e4b779f3bd6bc1b11d8d6d3dac",
       "size": 70083
@@ -3817,6 +3822,11 @@
       "path": "patch/t2_load.elg",
       "sha256": "2c85c54a72a35eb5f05a8b3c8a9aed1f27a5cd01c484b276c2246140ec1abb5f",
       "size": 117751
+    },
+    {
+      "path": "patch/t2_logo.elg",
+      "sha256": "cd768d86adf6882318f1f17eed052ceebb7c485b3b2b91d499ac8a4d1cd1daa1",
+      "size": 184259
     },
     {
       "path": "patch/t2_music.elg",
