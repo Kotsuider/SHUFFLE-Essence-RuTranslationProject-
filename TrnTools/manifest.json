@@ -1,0 +1,3952 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-12-19T12:44:21.964Z",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": ".nashaversija/0613_00.sob",
+      "sha256": "ee88c526f4a59070aee8c6f306e10ef0345d3de0f0eaf0f3efa5103fbf3788ce",
+      "size": 53566
+    },
+    {
+      "path": ".nashaversija/0613_01.sob",
+      "sha256": "6ae70595b234e7e574da44c2139a41cd6b005d7cc6c915aa2bb005f279c77f16",
+      "size": 16436
+    },
+    {
+      "path": ".nashaversija/0613_02.sob",
+      "sha256": "ed4be2f25288617475a153aaad9a4837cef20629fc9978c906a65cfc7d176547",
+      "size": 30362
+    },
+    {
+      "path": ".nashaversija/0614_00.sob",
+      "sha256": "721e63aa2015a614ee761c5b76023847a7720fc48c1a88b25d652aafd9be957b",
+      "size": 15180
+    },
+    {
+      "path": ".nashaversija/0614_01.sob",
+      "sha256": "3128530b598e98327c7764ed35d97d90f22d357101ece6decacf33f067ec41bc",
+      "size": 40807
+    },
+    {
+      "path": ".nashaversija/0614_02.sob",
+      "sha256": "fceecdae2072f76d29b0507adb004522caee68ddcc4e7fe8b296e2b871235e5b",
+      "size": 61679
+    },
+    {
+      "path": ".nashaversija/0614_05.sob",
+      "sha256": "4e20e2c37e2e6aeec5df38e8cd363fd183cda796fcc22770ad297eb7d8ad010f",
+      "size": 14259
+    },
+    {
+      "path": ".nashaversija/0615_00.sob",
+      "sha256": "43b8797edbe0fc4f0f3429c2741ced0781f1b85cc4cef23ab87111118fa9239d",
+      "size": 14274
+    },
+    {
+      "path": ".nashaversija/0615_01.sob",
+      "sha256": "912f2493b6e57831571a2383cdab2868274eba9e26817703cc3471dd2945c01d",
+      "size": 115421
+    },
+    {
+      "path": ".nashaversija/0615_04.sob",
+      "sha256": "e742f1bab6bb55dabef14793d9c923871f3ecb961c9c5ffeea3d38c2cfdef0fc",
+      "size": 19172
+    },
+    {
+      "path": ".nashaversija/0615_05.sob",
+      "sha256": "dc77b126c4ba9c203c21cb5132e6a4b89848ec4d99952ddca5dd2f6a857452b1",
+      "size": 24035
+    },
+    {
+      "path": ".nashaversija/0615_06.sob",
+      "sha256": "b10c5dde41140951ac6987f31626dad5c1c43be8e0ea725f88a131cc656bc8ff",
+      "size": 20566
+    },
+    {
+      "path": ".nashaversija/0615_07.sob",
+      "sha256": "8bc0d7a377c08ab1083ad28792da167784cef4fbbb9ad858404c26bb5768a66b",
+      "size": 71441
+    },
+    {
+      "path": ".nashaversija/0615_09.sob",
+      "sha256": "49974869517d4d2876160be85ed2afc9dc6aa542fea678711c8f1ea2c5b795ee",
+      "size": 32914
+    },
+    {
+      "path": ".nashaversija/0616_00.sob",
+      "sha256": "345f735d48363f43721044a9c4c98e774258842e718677a0fa3ae8e2c8216e87",
+      "size": 61413
+    },
+    {
+      "path": ".nashaversija/0616_01.sob",
+      "sha256": "1bb3cf0d550a2513583e8b62748d09921d9cacfdc8278621a9822ef63e6a523f",
+      "size": 59776
+    },
+    {
+      "path": ".nashaversija/0620_00.sob",
+      "sha256": "b363fff7ae416e4abd8bd6fb89718ede7ddde5af1ea0bbf826ca8ff3fc28bad1",
+      "size": 23516
+    },
+    {
+      "path": ".nashaversija/0620_01.sob",
+      "sha256": "a5f412cdaaaaef94a1c46b7e15ba822463ca749fad87e75819ab6d795a5de4d2",
+      "size": 87804
+    },
+    {
+      "path": ".nashaversija/0621_00.sob",
+      "sha256": "24e5ed4347ec4ed3bba4aeda60dc0476d0213b97fc0618e758a4496c7be1ac2c",
+      "size": 12405
+    },
+    {
+      "path": ".nashaversija/0621_01.sob",
+      "sha256": "19f0040dc4fdf99971ebd2d8fe37bc61299a551699d10ba5f45e45a442b693a4",
+      "size": 28052
+    },
+    {
+      "path": ".nashaversija/0621_02.sob",
+      "sha256": "b73b46c6172101d7c176b9f22a078d88faf9ed450339eb13abfb698ba8d169ca",
+      "size": 29225
+    },
+    {
+      "path": ".nashaversija/0621_03.sob",
+      "sha256": "38d946b1645f77e8145f3c30dd9f36d531164a3881e3fbf955c6cc398037559c",
+      "size": 60970
+    },
+    {
+      "path": ".nashaversija/0621_06.sob",
+      "sha256": "2b8f3ad0b22fc69cafcd7f84dc3e1848e11033332a57e65fbb5c01529f925ed8",
+      "size": 32076
+    },
+    {
+      "path": ".nashaversija/0623_00.sob",
+      "sha256": "7efae7a6cbfb1d87dd81a122bbe79157617f069f6b2de6e40420e6184ccf1c23",
+      "size": 58028
+    },
+    {
+      "path": ".nashaversija/0623_02.sob",
+      "sha256": "1cb79a125633741234bfe7c53fa25adeb6816630b18fd026ef160be2e439d9d9",
+      "size": 57666
+    },
+    {
+      "path": ".nashaversija/0624_00.sob",
+      "sha256": "2101e9b17b8391b2f6a098367c02c50d186b0994cf2aa7bfdc892e4ac32b45a0",
+      "size": 33544
+    },
+    {
+      "path": ".nashaversija/0624_01.sob",
+      "sha256": "fd6904a0091a1e6a85069ec0b8f5c92c4c3b945354d7ab73c0276b49372a15bd",
+      "size": 6385
+    },
+    {
+      "path": ".nashaversija/0624_03.sob",
+      "sha256": "4a6bf29a0769f6d72b2b0da9c225eb06f64a2528b7f852315fa48c780d0cf102",
+      "size": 24969
+    },
+    {
+      "path": ".nashaversija/0624_04.sob",
+      "sha256": "25e32868814e53458e9d6883095187dfb8da03a999ab0952c80cbbfb7403ba8c",
+      "size": 18376
+    },
+    {
+      "path": ".nashaversija/0627_00.sob",
+      "sha256": "3f3302fc8ac71bb156334bb6eb4731fdf29f8924718de8df498f2f9c79c9722a",
+      "size": 16879
+    },
+    {
+      "path": ".nashaversija/0627_01.sob",
+      "sha256": "80c819d60cb6f4d7055e4ffe7b364dbc58431a52bfa3a3e8bfd065db1f331bb7",
+      "size": 27040
+    },
+    {
+      "path": ".nashaversija/0629_00.sob",
+      "sha256": "b5b98b02a11df66a1b2d92a5ad264048f945c0ee7816382b992de01ce1b5bfb6",
+      "size": 19168
+    },
+    {
+      "path": ".nashaversija/0629_01.sob",
+      "sha256": "c812a6e8c57b69f0b02598cb3308f1f58d5d28f70f30400a41e536400dcf52b7",
+      "size": 43519
+    },
+    {
+      "path": ".nashaversija/0629_02.sob",
+      "sha256": "6dbb3020a6705306c69232d8556b39b5e7a2cd479a6dabaceb19148b02cc823b",
+      "size": 22615
+    },
+    {
+      "path": ".nashaversija/0629_03.sob",
+      "sha256": "e9014c52f4dbaccae3eb969bb01c0aa5a73f79b6ccaf087165db66c9f92a8429",
+      "size": 16079
+    },
+    {
+      "path": ".nashaversija/0702_00.sob",
+      "sha256": "10696ed949f0c70569fac2f1da9badf8f7dbfed68d003758ceaed88e77d09e18",
+      "size": 36162
+    },
+    {
+      "path": ".nashaversija/0702_03.sob",
+      "sha256": "291fb2dafc2043fab5c8304b185ff9ab743b14294c52a3e1832dcf9ca811640d",
+      "size": 22296
+    },
+    {
+      "path": ".nashaversija/0702_05.sob",
+      "sha256": "871ec5d4c624772aa503559c08e69db01d8be85543748893b8f074a649160c69",
+      "size": 12545
+    },
+    {
+      "path": ".nashaversija/0702_06.sob",
+      "sha256": "6e17dad86c88110fd3ec3b6a10e33fcd232138c66130c3e670330934c95198ee",
+      "size": 36379
+    },
+    {
+      "path": ".nashaversija/0702_07.sob",
+      "sha256": "036d1119d9f6e50d7c9fb0e8fad86f914d36daa6ea38f515ec66fbcd76880a76",
+      "size": 45860
+    },
+    {
+      "path": ".nashaversija/0702_08.sob",
+      "sha256": "02acc3a28a2a2371de41c183aab483eec706efff41a771e6261e081eb979cb82",
+      "size": 8836
+    },
+    {
+      "path": ".nashaversija/0704_00.sob",
+      "sha256": "2d9708f2235ba67ade79d5f936a1f5884ec885dccf0b7ad25e35c5ee497bf800",
+      "size": 31832
+    },
+    {
+      "path": ".nashaversija/0704_01.sob",
+      "sha256": "a53a9e7919de82472a2872b412da8fbc101fb6299f6a1d061782cd3460fcbd0f",
+      "size": 39165
+    },
+    {
+      "path": ".nashaversija/0704_05.sob",
+      "sha256": "8913274cca883921d199f7c3fe00c17a7bac401ee71be6f57970fbf7527e4450",
+      "size": 44715
+    },
+    {
+      "path": ".nashaversija/0705_00.sob",
+      "sha256": "da4f54e411a0d5f291779b7e50f92a3a063a4171f11917586f0e905b8af81b4d",
+      "size": 27296
+    },
+    {
+      "path": ".nashaversija/0705_01.sob",
+      "sha256": "91b16bd38452f17ba5951ce42beb696f8b28db9388b9078c86fa96a3084833d4",
+      "size": 23808
+    },
+    {
+      "path": ".nashaversija/0705_02.sob",
+      "sha256": "05f8dcc8620f6e7b6e38c05715aa31e9d397fb6d256f298c5f546bd7724ac446",
+      "size": 54222
+    },
+    {
+      "path": ".nashaversija/0705_04.sob",
+      "sha256": "0787aae5413f74550395b6b14315a634e28a87d045de951d7b88d5df0fe1d3b5",
+      "size": 15986
+    },
+    {
+      "path": ".nashaversija/0707_00.sob",
+      "sha256": "4aa5883ee1890901d46b8b1590efb01a11f900e4c981887ee7ae827a044cd41b",
+      "size": 23035
+    },
+    {
+      "path": ".nashaversija/0708_00.sob",
+      "sha256": "31f0b68b3f8299cb6fa5fe412ee887de292fe8030bcdcad92d88d3eba0f343fb",
+      "size": 16467
+    },
+    {
+      "path": ".nashaversija/0709_00.sob",
+      "sha256": "0f37c498f11895ee767a500aa2006ac3d1a37e6290924e867e3f15f886a45e38",
+      "size": 24109
+    },
+    {
+      "path": ".nashaversija/0709_05.sob",
+      "sha256": "df331613a7a8c7dde82cd4790476b232b17f2744be6c6ad39dc3fd5563ea5f51",
+      "size": 23512
+    },
+    {
+      "path": ".nashaversija/0709_06.sob",
+      "sha256": "acb73d2cdf92e196bc320cad3f3359f4f53d02c4acc4f2b5dc5ce0308b1965dd",
+      "size": 73470
+    },
+    {
+      "path": ".nashaversija/0710_00.sob",
+      "sha256": "57d4de09eabecaffc97b174e5fa4525fc49d88e17fc669207e1f8f307ea7ff7d",
+      "size": 10897
+    },
+    {
+      "path": ".nashaversija/0710_01.sob",
+      "sha256": "35d63cf61df916cf0e1729dc4c6cfe825eff6bba507682cb129ac9a458f4c95e",
+      "size": 19007
+    },
+    {
+      "path": ".nashaversija/0711_00.sob",
+      "sha256": "db1103a3911e882b44fa7383208bf7642344e50e1b34639830d1d804da71699f",
+      "size": 19377
+    },
+    {
+      "path": ".nashaversija/0711_02.sob",
+      "sha256": "6c376cf26f3a214e108cc39419e2ded614f6cb489eb76039a6cc447e80516ec2",
+      "size": 18889
+    },
+    {
+      "path": ".nashaversija/0711_03.sob",
+      "sha256": "b68419397efa77d3d86d3289a18fa975b598b8c354abe431c41ce00a24e2d6f3",
+      "size": 21293
+    },
+    {
+      "path": ".nashaversija/0712_00.sob",
+      "sha256": "07d60660ed1e4e1bf66ffb519fa77961ecf0c0106af3c46a6aed37479369ff89",
+      "size": 16386
+    },
+    {
+      "path": ".nashaversija/0712_01.sob",
+      "sha256": "caf99c3031374d15c1ea170dc51c1ca4468cefd2bdaca8b0c8779b4c66a3ece6",
+      "size": 82850
+    },
+    {
+      "path": ".nashaversija/0712_04s.sob",
+      "sha256": "94fb3024af098f5d54e533d9ffd406aa5a074ae18a24803225cb4c92b02cdfd1",
+      "size": 37984
+    },
+    {
+      "path": ".nashaversija/0712_05.sob",
+      "sha256": "36cdaa4ca5f617a53cd67564f04d89a4f9682c1f1c35fdf3e4cc483ca68e1b7b",
+      "size": 24960
+    },
+    {
+      "path": ".nashaversija/0712_06.sob",
+      "sha256": "db731f35a183a12e868256e3ed9e0948d62e96b4b44d41fad539333cbde00b7b",
+      "size": 26132
+    },
+    {
+      "path": ".nashaversija/0712_07.sob",
+      "sha256": "ec566a199b4192a727cd133eb99d2896e6696813b5cf38d6198322e5fc771a22",
+      "size": 19501
+    },
+    {
+      "path": ".nashaversija/0712_08s.sob",
+      "sha256": "0513d110a0479d780fa78a5ed315fe4bd8cbe30172a9482d7c3e7ae255fde643",
+      "size": 21655
+    },
+    {
+      "path": ".nashaversija/0714_00.sob",
+      "sha256": "47392104f74a570c98d32b6422369085741da3a4fa1a8fded5fd42f121f7a4e3",
+      "size": 18343
+    },
+    {
+      "path": ".nashaversija/0714_01.sob",
+      "sha256": "dc5db2631968efb531e96aa4e07c947338d62b3705d6d2523484ce045a98bf20",
+      "size": 32188
+    },
+    {
+      "path": ".nashaversija/0714_02.sob",
+      "sha256": "6868cfc37dee489ca2658a25d587529294e54411b34bc3bfeee52e8e1e199f66",
+      "size": 39277
+    },
+    {
+      "path": ".nashaversija/0714_03.sob",
+      "sha256": "99262f2c4c08cb8392ce7a7dbeabba05df6c8c44c22ac90f0ddb69ef3286e2fd",
+      "size": 19451
+    },
+    {
+      "path": ".nashaversija/0715_00.sob",
+      "sha256": "c4dfe2f6e6af521dd5f234dbf5560fc8b73624f67175539c69d9065b6c04b868",
+      "size": 12972
+    },
+    {
+      "path": ".nashaversija/0715_01.sob",
+      "sha256": "ea6ee2dae8dd96bf932eed62aa83216efa228161124dd9f09c73fcc0f817c900",
+      "size": 27877
+    },
+    {
+      "path": ".nashaversija/0715_02.sob",
+      "sha256": "5043950845d4435abbd10b440a7484769d7efc2b931f3fee737aa0b4e48a1c5a",
+      "size": 34007
+    },
+    {
+      "path": ".nashaversija/0715_03.sob",
+      "sha256": "4b8d41ca704b3e349c3c5ec6f71dafafa5e790db22904b3aa880018b6173460f",
+      "size": 21275
+    },
+    {
+      "path": ".nashaversija/0715_04.sob",
+      "sha256": "a6cabc2b9791b7101073bfd3a57bd187bc1006fd792832925287cf7a6b3dbdf2",
+      "size": 44927
+    },
+    {
+      "path": ".nashaversija/0716_00.sob",
+      "sha256": "9b7263ab7904f51b2116938e977248ea557a4d20c88e05c81100f29834cca920",
+      "size": 12554
+    },
+    {
+      "path": ".nashaversija/0716_01.sob",
+      "sha256": "4c3457b9b1a4d14a4b8e6e3469c120aa6e5b3c7461fd9fdbddf79a8ba5960090",
+      "size": 16789
+    },
+    {
+      "path": ".nashaversija/0716_02.sob",
+      "sha256": "e071dea4f193d8f3765c890099d84b099fb8a9d9573c8fcef66d130187d91e2d",
+      "size": 27106
+    },
+    {
+      "path": ".nashaversija/0716_03.sob",
+      "sha256": "343d2a94c02d6d2096e04481e32757cc4d70edee1bc74511229b5486ba00a355",
+      "size": 33799
+    },
+    {
+      "path": ".nashaversija/0720_00.sob",
+      "sha256": "2236f3806212d9c224aace269e9198a2a275ab10240f7a24a87ee1da2e5abe0a",
+      "size": 14826
+    },
+    {
+      "path": ".nashaversija/0720_01.sob",
+      "sha256": "ae7bb0be9a7cb9b191bdb1267224de997275474df096316320ded3e13be9815f",
+      "size": 37367
+    },
+    {
+      "path": ".nashaversija/0720_02.sob",
+      "sha256": "a260f0fc27be1458c1c73a9fe4f10338d1a049651fd7a2acc61625e8fd543210",
+      "size": 15941
+    },
+    {
+      "path": ".nashaversija/0722_00.sob",
+      "sha256": "a452eb8b0cd1bf89143e12ec59f833e0425780cea32b5cefa89101e0c8f15b8f",
+      "size": 31696
+    },
+    {
+      "path": ".nashaversija/0722_01.sob",
+      "sha256": "f4d5c20113a39ba9075a9dfdfaa788ae384a91c032df6da2f0285a24cc11d130",
+      "size": 19183
+    },
+    {
+      "path": ".nashaversija/0722_02.sob",
+      "sha256": "4585887ef929c67abee9b1faa864bdb0615fe93d1df2aaddf58d1051a5080eab",
+      "size": 29130
+    },
+    {
+      "path": ".nashaversija/0722_03.sob",
+      "sha256": "6eba423f4f1b158f1dfdadd69b94204a083dc90a56e50d6465eecf6c8f529cda",
+      "size": 42773
+    },
+    {
+      "path": ".nashaversija/0723_00.sob",
+      "sha256": "f28067a523e3d5a499ad44eda06977d33594214345914221d57770ea07feb84b",
+      "size": 25545
+    },
+    {
+      "path": ".nashaversija/0723_01.sob",
+      "sha256": "ebac02bace01da8acade7437d840c5a008527501051dc2d3688868764c4a4eb4",
+      "size": 19900
+    },
+    {
+      "path": ".nashaversija/0723_02.sob",
+      "sha256": "3b355b8c198d3d5b360ea2b865483c610cbabe27f7238556455259a84f663fd3",
+      "size": 22490
+    },
+    {
+      "path": ".nashaversija/0725_00.sob",
+      "sha256": "d1147a932f299c9ae46a1313d14dccbdb784a6eebc56544506cfd4679ba4c940",
+      "size": 85337
+    },
+    {
+      "path": ".nashaversija/0725_02.sob",
+      "sha256": "87efb2a1f7ba7c8deec6c2da5c00fc47012eda223257d67cae8423a26c06082a",
+      "size": 33738
+    },
+    {
+      "path": ".nashaversija/0728_00.sob",
+      "sha256": "fa9d42e76e1ea08362980c3359ca44cb997d35a37e7ec9387cde0f9df52ae14a",
+      "size": 30017
+    },
+    {
+      "path": ".nashaversija/0728_01.sob",
+      "sha256": "adc57ac5828a9fae1d88a14d78818be3dcdc9a0c047dbc561f5660b1f8992c9c",
+      "size": 16277
+    },
+    {
+      "path": ".nashaversija/0728_02.sob",
+      "sha256": "e702510d2db268b0f9bcfe1d793a4831abc292121c8704fbe0d85ae82f2696dd",
+      "size": 16730
+    },
+    {
+      "path": ".nashaversija/0728_03.sob",
+      "sha256": "e25ee26700262d414de7afded76e0b5add4d4727f0cafeb9957f960f5078e086",
+      "size": 23566
+    },
+    {
+      "path": ".nashaversija/0729_00.sob",
+      "sha256": "94b415e716e722d4feb23cfbb367713bbd37dddc289cc9c1e4f9c65adf8a22e0",
+      "size": 40682
+    },
+    {
+      "path": ".nashaversija/0730_00.sob",
+      "sha256": "8609ce44d1ffdedeab0a4af54e402478ed870f52aeb72f3101fb7907c946a94a",
+      "size": 88009
+    },
+    {
+      "path": ".nashaversija/0730_01.sob",
+      "sha256": "f6c323961b0e2bfe51b3ed6b1fabbe3ac7f28622fd354051c02c29217f12d57c",
+      "size": 16955
+    },
+    {
+      "path": ".nashaversija/0802_00.sob",
+      "sha256": "8da84940ff27aac0dd610166a1dfa9d204f111432db063e311d4ae6bcff2ec5b",
+      "size": 42670
+    },
+    {
+      "path": ".nashaversija/0802_01.sob",
+      "sha256": "c82c67af1ffd7fecd49c1a4c65e68db74b6d7ae37b9e36d85884ff71a73f2301",
+      "size": 19751
+    },
+    {
+      "path": ".nashaversija/0802_02.sob",
+      "sha256": "4df52895e42b39d4980fc881495aaefc96a5e3944d9dd9c25b66e8c38df6ca0f",
+      "size": 12574
+    },
+    {
+      "path": ".nashaversija/0802_03.sob",
+      "sha256": "2bd1b388f7785149916d6d856c3194f29e331ce01febbc750cfd12dd970ccb29",
+      "size": 64407
+    },
+    {
+      "path": ".nashaversija/0805_00.sob",
+      "sha256": "972aec1f27bca7cbded8b3d86af03f299727762c1056705ddcd105224e25f08e",
+      "size": 34794
+    },
+    {
+      "path": ".nashaversija/0805_01.sob",
+      "sha256": "5a4bf9159e01e8c738263cae9a44b5199375c262cdb619a713cc9fa27df0eb14",
+      "size": 39370
+    },
+    {
+      "path": ".nashaversija/0805_02.sob",
+      "sha256": "7fb76f5c099250116e3898129bfbae4b90c31ecb02eb3bee8eee205d0e7dcaf9",
+      "size": 31531
+    },
+    {
+      "path": ".nashaversija/0805_03.sob",
+      "sha256": "461103866805dba28e121b0f4eb70f4af53eda3164e059c4fc11ed09504a71f8",
+      "size": 25714
+    },
+    {
+      "path": ".nashaversija/0805_04.sob",
+      "sha256": "d06bc686a0b3e3609322577cd9d0b30d36a63d92bc27f1bb72791e28e173906d",
+      "size": 26171
+    },
+    {
+      "path": ".nashaversija/0807_00.sob",
+      "sha256": "d7389cd4047f06681976f6756f85dd7cabee976af35380a0f63e0cf95d276fe6",
+      "size": 23871
+    },
+    {
+      "path": ".nashaversija/0810_00.sob",
+      "sha256": "aca83c01dcba7f647593fb67ad7ef3911cb4920a2832a7059ce09a68fa8ecbd2",
+      "size": 28273
+    },
+    {
+      "path": ".nashaversija/0810_01.sob",
+      "sha256": "513a5b6d3c1498312803b4ef5c36a8adf348616c4c298fe58c19a83bde8ec81d",
+      "size": 28778
+    },
+    {
+      "path": ".nashaversija/0810_02.sob",
+      "sha256": "e495af05d05ca2f3b18e7ef414c9b204c4335926588b2b3011f8fe97966125da",
+      "size": 20223
+    },
+    {
+      "path": ".nashaversija/0810_03.sob",
+      "sha256": "b2f10eb7397f55540cd1ac9f1fb05149a9fe8d1a636f4434730d601324e1825d",
+      "size": 39863
+    },
+    {
+      "path": ".nashaversija/0811_00.sob",
+      "sha256": "d6f79dd05e1826290bf081da12c4850387855b8a5b01ba1a00a08f9207719b68",
+      "size": 34798
+    },
+    {
+      "path": ".nashaversija/0811_01.sob",
+      "sha256": "f5f0c17ddbaf48b9446e90a1f234c225eb2f243bc8b0faca1bdf71afb8c5d112",
+      "size": 38782
+    },
+    {
+      "path": ".nashaversija/0811_02.sob",
+      "sha256": "351a58ad40f2ba3967db2d4572aee42d5fd1c4fdea16b9d79bc41d720784d577",
+      "size": 15204
+    },
+    {
+      "path": ".nashaversija/0811_03.sob",
+      "sha256": "58488d105055b5363f437e9c40fe82ce634c42c7a194b4f6deb65d8d5e46a84c",
+      "size": 20275
+    },
+    {
+      "path": ".nashaversija/0811_04.sob",
+      "sha256": "bc558d8629e4f1626427300f68eb869b3dffa0b0357415bf5c746a66b70d0554",
+      "size": 47043
+    },
+    {
+      "path": ".nashaversija/0811_05.sob",
+      "sha256": "1e8a7a7717244c0496ad47c1347ef1b18edb366339c31c73beb98006b8b14290",
+      "size": 24922
+    },
+    {
+      "path": ".nashaversija/0811_06.sob",
+      "sha256": "f257d2d02d0f40ab270dc6fd788d1f2c9d4e88d77a34fff1200ec06e76e43bea",
+      "size": 22654
+    },
+    {
+      "path": ".nashaversija/0813_00.sob",
+      "sha256": "cab91f6235923dfeebfab9dc59a2a57dfd9fcfe31ab466247221707faf8eec0b",
+      "size": 17583
+    },
+    {
+      "path": ".nashaversija/0813_01.sob",
+      "sha256": "1ed58daa1583b72d21ce4ecf538018588a05262d40e2bf1e2ebd30a8affaf36e",
+      "size": 22197
+    },
+    {
+      "path": ".nashaversija/0813_02.sob",
+      "sha256": "0baa07c869840d797e9f509bacf3201a6bd957d47c752b5a7d365914a8914c34",
+      "size": 34774
+    },
+    {
+      "path": ".nashaversija/0818_00.sob",
+      "sha256": "76c0bc693edd35b94e0f268854dd46fbcf3c9144f63c543ff33aae3a9a791be3",
+      "size": 18528
+    },
+    {
+      "path": ".nashaversija/0818_01.sob",
+      "sha256": "4325fdbf23653a8f9db12ba7a973fe46848737f59e2d31318635bb877eb428f8",
+      "size": 12641
+    },
+    {
+      "path": ".nashaversija/0818_02.sob",
+      "sha256": "72961032b66eca1778fecd29126285ecceb528109ebc68887b065b98560d43c1",
+      "size": 30701
+    },
+    {
+      "path": ".nashaversija/0819_00.sob",
+      "sha256": "d503914719fd06b4ecb8ba824b9af513cd3e9ca1598f5e70452d6a34047a29e3",
+      "size": 27825
+    },
+    {
+      "path": ".nashaversija/0819_01.sob",
+      "sha256": "d421c3e0ccd96894abb70a91632908e3b5fcb8058e645b5d9be2e5652347e867",
+      "size": 27585
+    },
+    {
+      "path": ".nashaversija/0819_02.sob",
+      "sha256": "2d2a29f8cb5526fae7104e4774743c11e3a611789e28e5bccf32eae354acfec8",
+      "size": 36109
+    },
+    {
+      "path": ".nashaversija/0819_03.sob",
+      "sha256": "0bc57fa0a841215f116ba8783094908bb3e8ddc9e0562519702e8d1982f32051",
+      "size": 38320
+    },
+    {
+      "path": ".nashaversija/0819_04.sob",
+      "sha256": "a0859490f6a120432cdaa12ba3ddedc016cec527d43667f84850dff9b0ef3847",
+      "size": 68090
+    },
+    {
+      "path": ".nashaversija/0824_00.sob",
+      "sha256": "b70345501cf12b3aed62940e4da48daccaf0dcebd0cfa33d9086440da198876b",
+      "size": 83144
+    },
+    {
+      "path": ".nashaversija/0824_04.sob",
+      "sha256": "62608c625ec8210a29080d2f711a9c619c3e56c58768ea3a00769fcde78b2358",
+      "size": 23205
+    },
+    {
+      "path": ".nashaversija/0824_05.sob",
+      "sha256": "d12021df46a09bff093d064bf7aacd051f0c47a2a2ba14682809f9f29e2dd08d",
+      "size": 26718
+    },
+    {
+      "path": ".nashaversija/0827_00.sob",
+      "sha256": "717ccfd59f78025d330cb46ae53a5af3ccec8fd93f54d9e7403b33fd65f0a157",
+      "size": 19356
+    },
+    {
+      "path": ".nashaversija/0831_00.sob",
+      "sha256": "01fe3d29adc11ddab484cd1d546fbe15d0bc78981f783717f0a8c538615a8256",
+      "size": 31522
+    },
+    {
+      "path": ".nashaversija/0831_01.sob",
+      "sha256": "5e806aa3adc4d48ada0116bf9a89b9ee6c6a6ce9bfc1ae221455bef55e2979de",
+      "size": 9977
+    },
+    {
+      "path": ".nashaversija/0901_00.sob",
+      "sha256": "6569a623a81f19540e9387e5cb7c35737a747801c192b16b33c7ca56ba0161f1",
+      "size": 28993
+    },
+    {
+      "path": ".nashaversija/0901_01.sob",
+      "sha256": "2c39257d8fe5194de8f4920c72167865cd8082e63fad0fe09f1bc63a16a08770",
+      "size": 19211
+    },
+    {
+      "path": ".nashaversija/0901_02.sob",
+      "sha256": "9bc1c0841a441298bb9381f1b1cc9c549102bdca8ade0fe74b76b0b60a92b22d",
+      "size": 29810
+    },
+    {
+      "path": ".nashaversija/0901_03.sob",
+      "sha256": "ba91fce2cebcc82818a084eb94f2f8cfae0d93d119f9a1032ba1e41205bec55b",
+      "size": 13239
+    },
+    {
+      "path": ".nashaversija/0902_00.sob",
+      "sha256": "16b8a780b791262066ebc627122e59425a4a24506cd2359fcf646eb78a0237e7",
+      "size": 18028
+    },
+    {
+      "path": ".nashaversija/0902_01.sob",
+      "sha256": "36f4e9051f24890eeadf3245715c3c13f0285ac3825947381b808139a6a3dbda",
+      "size": 30206
+    },
+    {
+      "path": ".nashaversija/0906_00.sob",
+      "sha256": "239c72f5402017baa49de1813d872249fece42b1c3a63166f98e957a3bcf189e",
+      "size": 46510
+    },
+    {
+      "path": ".nashaversija/0906_04.sob",
+      "sha256": "8d39f26aecde6f54ec92f9a3bf17e0476d76356560464149ef66884cfac9f1f3",
+      "size": 32816
+    },
+    {
+      "path": ".nashaversija/0906_05.sob",
+      "sha256": "97984c8c4465fff463aac107264b9ef8f3db15ce9c97d305ca65a90a08a6babf",
+      "size": 17871
+    },
+    {
+      "path": ".nashaversija/0908_00.sob",
+      "sha256": "51f0cbd785f6762449e3b10bdcf27c9e5c213eed781f2e5208a031ff2b1694e4",
+      "size": 44254
+    },
+    {
+      "path": ".nashaversija/0908_01.sob",
+      "sha256": "b7ec3013a9b8a92c6c9e356343ff9bcc0cfb6843dc73405379292d83e4a83ce1",
+      "size": 52548
+    },
+    {
+      "path": ".nashaversija/0910_00.sob",
+      "sha256": "6cdc84df6de700bb22e0b5e2b1b3a650e7988f194bc5377055c5f8f5aab26921",
+      "size": 48645
+    },
+    {
+      "path": ".nashaversija/0910_03.sob",
+      "sha256": "88019bb90b53b40feec6a8cb044bdb2a4834d9bd4ecf5af531d1508fe455fb32",
+      "size": 40209
+    },
+    {
+      "path": ".nashaversija/0910_04.sob",
+      "sha256": "def1a1e0e3777f209df0a1e897a0c7614b0a2ef666785b71a45455352066890f",
+      "size": 55676
+    },
+    {
+      "path": ".nashaversija/0911_00.sob",
+      "sha256": "c804f64a56d422702e923710f5224440fc1c2721c7561ca62a7acfde48c34ad4",
+      "size": 98903
+    },
+    {
+      "path": ".nashaversija/0911_01.sob",
+      "sha256": "ef22db51f3d77685e44ff8c4c335e8c468b197857b97127ee655ec2c7b230b83",
+      "size": 40565
+    },
+    {
+      "path": ".nashaversija/0912_00.sob",
+      "sha256": "fe7b62fd7ecc0299cfcf73006954764c01745843599e910b7a27f9cff629e347",
+      "size": 14066
+    },
+    {
+      "path": ".nashaversija/0912_01.sob",
+      "sha256": "25e583171fd82f4d0d2743824b1cda941754ef14a54a76dbabf7dea84a0123a8",
+      "size": 40351
+    },
+    {
+      "path": ".nashaversija/0912_02.sob",
+      "sha256": "12508f56bf731f890e316fc1674070ebe6cf45621bd722a28df75d9c9af88dd8",
+      "size": 52063
+    },
+    {
+      "path": ".nashaversija/0912_03.sob",
+      "sha256": "1a5ab17bbe833fec23eb0abf307d64f695d4090bff0838478f27b22b390bb94e",
+      "size": 9265
+    },
+    {
+      "path": ".nashaversija/0913_00.sob",
+      "sha256": "19f9b8c07560221d078854bac3bf9209b1ec4cad8030032ac10f9abe9e837b64",
+      "size": 17797
+    },
+    {
+      "path": ".nashaversija/0913_01.sob",
+      "sha256": "6aa716c744ef94361000c71a0fa0eb6074c8cf5e789742f8f50dd80a28d7f80b",
+      "size": 14190
+    },
+    {
+      "path": ".nashaversija/0915_00.sob",
+      "sha256": "8f5a98f98f7314d8830a924982031243a73c64aeb9c2e646defe660330c12996",
+      "size": 14348
+    },
+    {
+      "path": ".nashaversija/0915_01.sob",
+      "sha256": "221620a1c2141c195d5c0fdbbd342ae8f99b986de4f4224837c5691c0cdd5ddb",
+      "size": 23873
+    },
+    {
+      "path": ".nashaversija/0915_02.sob",
+      "sha256": "33481cce662dcd9be7ae7cda7f9c0f21325dd6bee5fea02fbb06a14ce8399bc5",
+      "size": 52991
+    },
+    {
+      "path": ".nashaversija/0916_00.sob",
+      "sha256": "0ec5795e81a8bbc8a929d1a47b70a89b472b4b8a9da353206f4cdb6eff414c86",
+      "size": 15630
+    },
+    {
+      "path": ".nashaversija/0917_00.sob",
+      "sha256": "c5760863ff511ede38e318fc5b80560edb4c2eb3319609f97ef066426a976282",
+      "size": 49280
+    },
+    {
+      "path": ".nashaversija/0918_00.sob",
+      "sha256": "a3c179680aad8b544b08caf484537699102ae760eccf60de456496a6dc1b7015",
+      "size": 48609
+    },
+    {
+      "path": ".nashaversija/0918_01.sob",
+      "sha256": "2f8663946bacaa0b4415eecbfb5ef95d8af5067f95b5a3e0f952980d3f94ae4b",
+      "size": 66471
+    },
+    {
+      "path": ".nashaversija/0918_02.sob",
+      "sha256": "f34b2361915b5f7a402b8b17f27200b7884474720637b26ee17b9832b7f4429a",
+      "size": 23826
+    },
+    {
+      "path": ".nashaversija/0918_03.sob",
+      "sha256": "69defdd8efec095cb95fed4e25e718364d89c43b59ffa6c74a4d1fb3024a0f07",
+      "size": 49342
+    },
+    {
+      "path": ".nashaversija/0919_00.sob",
+      "sha256": "6a1496a218dc29411cf9d90f97c1f9ba4503eedcf48546bb08cbdcf3033fcb80",
+      "size": 21520
+    },
+    {
+      "path": ".nashaversija/0919_01.sob",
+      "sha256": "809a4e4535f727f205bc98b36f3bc2ff0bf081948faf257349bb0df1f8cb4a7f",
+      "size": 47863
+    },
+    {
+      "path": ".nashaversija/end_asa.sob",
+      "sha256": "2b1b0b48a71333f300c07d841dd647e498812a6b2f16cc17482ebbb273daf2d9",
+      "size": 15417
+    },
+    {
+      "path": ".nashaversija/end_kae.sob",
+      "sha256": "5d158fdd7c710e322073d7ffc28e2e02e86fc7d2843460355643f5e205549b36",
+      "size": 25640
+    },
+    {
+      "path": ".nashaversija/end_lis.sob",
+      "sha256": "3791cf3480733d3eda9919f3b47851eb0de8dd4d076d16472215ac4b058f9543",
+      "size": 22885
+    },
+    {
+      "path": ".nashaversija/end_ner.sob",
+      "sha256": "af7fe1e96667eeba5a403c160f4bcf25b402b18931b13dad6834268c09153033",
+      "size": 25404
+    },
+    {
+      "path": ".nashaversija/end_pri.sob",
+      "sha256": "36d43c43fc867a9570c2d042f1c9c171d1cc9785c7b6a5ba116d82ec4affb4f6",
+      "size": 14816
+    },
+    {
+      "path": ".nashaversija/h_asa1.sob",
+      "sha256": "60117d2ebc19ed02e8e87e87cff73c9d893d8be0805034e98309a135d3804645",
+      "size": 123874
+    },
+    {
+      "path": ".nashaversija/h_asa2.sob",
+      "sha256": "e2300c3cafd64f28e84aabb82872a56213a2e89e01075080727f44ab807873d1",
+      "size": 87338
+    },
+    {
+      "path": ".nashaversija/h_kae1.sob",
+      "sha256": "c8a19949d2e97df6b329fdbeba40dae6f0dae7e25a6292bfdd5a63861196c967",
+      "size": 79937
+    },
+    {
+      "path": ".nashaversija/h_kae2.sob",
+      "sha256": "5eb1be66ac0c1bd47c012b3427ff247590e47ddc352dedefe529b82f7e1c014c",
+      "size": 111505
+    },
+    {
+      "path": ".nashaversija/h_lis1.sob",
+      "sha256": "af362b81c448fa2124f210403bf5f1c28c321da37744fe2445fec93b65df06b9",
+      "size": 78940
+    },
+    {
+      "path": ".nashaversija/h_lis2.sob",
+      "sha256": "b32668a86ad9a756d65b041fcc3035beb5113e31e7823304b4dc97ecf447f59b",
+      "size": 93209
+    },
+    {
+      "path": ".nashaversija/h_lis3.sob",
+      "sha256": "08f3360511934582736534099fbc9b6036261c89fa6c49e9dbcf215d7a4ee85e",
+      "size": 119909
+    },
+    {
+      "path": ".nashaversija/h_ner1.sob",
+      "sha256": "a7c841136f6eb7a8970e132807a9040e46472c6458170e0b3aa8767698d5e8f4",
+      "size": 79047
+    },
+    {
+      "path": ".nashaversija/h_ner2.sob",
+      "sha256": "d206e12b1313ccb14e9cb93d65ea7d4509323c203174295938cf7e682fe84085",
+      "size": 121819
+    },
+    {
+      "path": ".nashaversija/h_pri1.sob",
+      "sha256": "6f15ea8d47925111e71a04e5d36c26bbb2c28c088f7c4f99fadf3bcc8aeae839",
+      "size": 105901
+    },
+    {
+      "path": ".nashaversija/h_pri2.sob",
+      "sha256": "7961dfece3937f34b933b1aba50cf0c76ec891923c4fed10974ca2c7bfa7cade",
+      "size": 99129
+    },
+    {
+      "path": ".nashaversija/hashes.json",
+      "sha256": "4ab9f55f6a1dcaeaffbf8397c2958ec528a3e8f2b7c6791a22c95150bff6ea5f",
+      "size": 15992
+    },
+    {
+      "path": ".nashaversija/pri_0911.sob",
+      "sha256": "39b5b51c9d3d586e35c606cb374b7d0104227997bdbbac8530969a3b885bddcb",
+      "size": 14735
+    },
+    {
+      "path": ".nashaversija/sak_0720.sob",
+      "sha256": "2b332f5dd3e07c6b36030d704e8bcf7cbeeb4e056d6762c136a5167844fcb56f",
+      "size": 96239
+    },
+    {
+      "path": "patch/00_qsave.elg",
+      "sha256": "fa22f98fa4d729ece8668d31c53e7281c58edf5d0122fc491844645023f097ba",
+      "size": 11987
+    },
+    {
+      "path": "patch/01_qload.elg",
+      "sha256": "4ed225492c27b69417cf8a47482e92c0724f3368e486be4bf063aeb44b2050d8",
+      "size": 11987
+    },
+    {
+      "path": "patch/02_s_ret.elg",
+      "sha256": "3e0f8c98fa078cdb282baeb9077e931580097bf3d538b58be8fb4b0263637425",
+      "size": 11987
+    },
+    {
+      "path": "patch/03_save.elg",
+      "sha256": "0a0b5955378189affb0aea30ea90d222968f4d343e36efed49e1e0a0bbb027f4",
+      "size": 11987
+    },
+    {
+      "path": "patch/04_load.elg",
+      "sha256": "a69fe928b01a5a07f987f45bb142bde59d8d5bd5127a567b22b297184ea0fbe7",
+      "size": 11987
+    },
+    {
+      "path": "patch/05_skip.elg",
+      "sha256": "e2e80cb2310e1130a454993ab937992b69c657a24fbfd5ebea4dd0a70d90b17b",
+      "size": 23955
+    },
+    {
+      "path": "patch/0613_00.sob",
+      "sha256": "1f9caa503eecd1bb5adcb0ed3f14f9ce37447ba12a8c6b0f9558fa4b20e40ebf",
+      "size": 53591
+    },
+    {
+      "path": "patch/0613_01.sob",
+      "sha256": "a0a4730c5cb0513022b9934ab69bb532bf39e7aa6669caa8fc3cc38fc8171992",
+      "size": 17079
+    },
+    {
+      "path": "patch/0613_02.sob",
+      "sha256": "2b58a6c74d88932011e6517612dae2586c74726a2c8b27d96880293cda8efd53",
+      "size": 30908
+    },
+    {
+      "path": "patch/0614_00.sob",
+      "sha256": "25938e8aba306a9c9007cb8d6aa9dba9623c222fd3b201b48fff1006b7e12958",
+      "size": 15786
+    },
+    {
+      "path": "patch/0614_01.sob",
+      "sha256": "7bf5d48a7818280923e676c798fc3aaa7f5db3aa00a0de16c0bcb9f991f4cf05",
+      "size": 41604
+    },
+    {
+      "path": "patch/0614_02.sob",
+      "sha256": "ef125c5c28950df0f8d0cf68420c2665fc328aa5bac9e17d3d1b4a14b5d66477",
+      "size": 63145
+    },
+    {
+      "path": "patch/0614_05.sob",
+      "sha256": "edb45258b51ee737c28931f858869e94730612a9b09b179473754aa3fcc921ef",
+      "size": 14482
+    },
+    {
+      "path": "patch/0615_00.sob",
+      "sha256": "d17fec64caf6453d4073fb950338e0e217a22e16bb1860cd5546414379d369cf",
+      "size": 14406
+    },
+    {
+      "path": "patch/0615_01.sob",
+      "sha256": "549be5296e975f5e9e484bfca5b864cd03127ba51786fa9da1023fa6ddabcaae",
+      "size": 117439
+    },
+    {
+      "path": "patch/0615_04.sob",
+      "sha256": "31722dcc4fcfb66fe17805635d86fd18008ecca70205f2db67e37654a53bbb7c",
+      "size": 19608
+    },
+    {
+      "path": "patch/0615_05.sob",
+      "sha256": "df687d766d871973f86bbfc2505f3578b5e67eb8b0269c144b17d6e9899484ae",
+      "size": 24600
+    },
+    {
+      "path": "patch/0615_06.sob",
+      "sha256": "e074977105d2345c3d121d5169d3066dcc52f7c460d7480e349286d3ec8bd2c2",
+      "size": 21050
+    },
+    {
+      "path": "patch/0615_07.sob",
+      "sha256": "9287b05ce3160b047e37805a78ad129b8ea6336272caf6099ba4df33f7c13265",
+      "size": 72426
+    },
+    {
+      "path": "patch/0615_09.sob",
+      "sha256": "1244dca847a7c5558d98b7b3c1896386dcfb529661f2a2760005868d00cd6707",
+      "size": 33423
+    },
+    {
+      "path": "patch/0616_00.sob",
+      "sha256": "41f6ce072c55adbda38234cff305381bab61366b8c29d58e6b905041b2badfbd",
+      "size": 62881
+    },
+    {
+      "path": "patch/0616_01.sob",
+      "sha256": "27c3204247c0cceb6a121bb6fdd038517a7a8f0acb140ad8763e4f90acbf2a4a",
+      "size": 60646
+    },
+    {
+      "path": "patch/0620_00.sob",
+      "sha256": "e98bc792de49dc01da1e97502cf2958d19cabb83406da0f52ffb6e49d00b8756",
+      "size": 23918
+    },
+    {
+      "path": "patch/0620_01.sob",
+      "sha256": "cc0081df2eb89f1958662f0772fdf41de750be0bd342d090668039f87a65613b",
+      "size": 89539
+    },
+    {
+      "path": "patch/0621_00.sob",
+      "sha256": "735696dda2759eae3af2e97d9264ecf6069e3f9d0568eeb785fa8a696c9d6aae",
+      "size": 12589
+    },
+    {
+      "path": "patch/0621_01.sob",
+      "sha256": "35932c8f87e9fc2c0de6d3ebc6625a583b70433ee130f429b25d0f54d5b91f4f",
+      "size": 28377
+    },
+    {
+      "path": "patch/0621_02.sob",
+      "sha256": "ff1c732984e1524e08f577e074715c0bdd8602894babb0c500655a5ec3e4574c",
+      "size": 29508
+    },
+    {
+      "path": "patch/0621_03.sob",
+      "sha256": "b9429c0645a63d648ef308480d65b5212861813e2f1495670e4c58e099e4a5b2",
+      "size": 62329
+    },
+    {
+      "path": "patch/0621_06.sob",
+      "sha256": "faf0e00299218d2a432c65f6f34a5979852feed05c7bc9097723882a04bd85d9",
+      "size": 32339
+    },
+    {
+      "path": "patch/0623_00.sob",
+      "sha256": "708e65b75634de1121329840204c1a0301f83540cadfead69960de027ff7331f",
+      "size": 58953
+    },
+    {
+      "path": "patch/0623_02.sob",
+      "sha256": "61b7d1f3225916b270009a13fbd4c408aa6f711cf790e3d904af98332ad5db19",
+      "size": 58988
+    },
+    {
+      "path": "patch/0624_00.sob",
+      "sha256": "3cc39c0203a6a0be1073eece879ae77c2b977bf8d3a793cf57dbe1974e509908",
+      "size": 34173
+    },
+    {
+      "path": "patch/0624_01.sob",
+      "sha256": "79e623eb2722b13d1bb37b4b92c69d62be5cdfb20e2caee72241ccdf984a8e93",
+      "size": 6399
+    },
+    {
+      "path": "patch/0624_03.sob",
+      "sha256": "ce3dfda04704d1fbf31153ed8a9d0a46d5dcd3fe1e1ccafd6a1a615f2c9a40a6",
+      "size": 25408
+    },
+    {
+      "path": "patch/0624_04.sob",
+      "sha256": "11b673514d6c410e7c90b941ec89cd383370f224ab09c0a8572f7744a3f0d8aa",
+      "size": 18744
+    },
+    {
+      "path": "patch/0627_00.sob",
+      "sha256": "7681e1f729278e1aa6c761a431392d1e3a3662fbbb982698d3d5fff30008c769",
+      "size": 17137
+    },
+    {
+      "path": "patch/0627_01.sob",
+      "sha256": "6bb92995bf32a7faff9e44404b1eabee83a975681430cb548dc78626a25b26ed",
+      "size": 27784
+    },
+    {
+      "path": "patch/0629_00.sob",
+      "sha256": "e2aefc2ddb87920ba1fdec68cbad28f120baba1aa8c100e024e21c2101bcaa36",
+      "size": 19690
+    },
+    {
+      "path": "patch/0629_01.sob",
+      "sha256": "27c368723a6ac26eab79ba93f7035576188328ea7db5efeca2e922fa9762f29d",
+      "size": 43891
+    },
+    {
+      "path": "patch/0629_02.sob",
+      "sha256": "09eb703e279549441b892cc996f2262fb62b62d15f5f1e702f03fb5bc62bffee",
+      "size": 23095
+    },
+    {
+      "path": "patch/0629_03.sob",
+      "sha256": "2c01a0e5640c9310c6e98e2e46602dc50ddabda3c9ed5b064c686e4650276cb4",
+      "size": 16404
+    },
+    {
+      "path": "patch/06_auto.elg",
+      "sha256": "168bcebd6b21f5d7e1b50e63325fd3ee60e4cb095fb21dd3225ded04d5ce543a",
+      "size": 23955
+    },
+    {
+      "path": "patch/0702_00.sob",
+      "sha256": "2d15e211debb1e3bd3a8a2615788a6e3df1e3c7c54ab09d38dd63c928b982994",
+      "size": 36260
+    },
+    {
+      "path": "patch/0702_03.sob",
+      "sha256": "c995052ff9c53e3dabd92f154eaa5000264c666ecf3489d7e8e9764f5bc29f28",
+      "size": 22419
+    },
+    {
+      "path": "patch/0702_05.sob",
+      "sha256": "1ac748d39b1f291ca3cdf12a1deb4d025f99c1157153347eed72f5e2a235bd48",
+      "size": 12588
+    },
+    {
+      "path": "patch/0702_06.sob",
+      "sha256": "2a386d29d08d04cd1352408ef72c397f307872a9693a26e029205a8e5a0e7c89",
+      "size": 36789
+    },
+    {
+      "path": "patch/0702_07.sob",
+      "sha256": "a6f7378ad5d488fb7ccda1987b4aefb0f63787e6c8110913f84c91e0f45db983",
+      "size": 47064
+    },
+    {
+      "path": "patch/0702_08.sob",
+      "sha256": "eb6d02885f8b7839bebd797448e55e04a21867d0ca2054e3b65fc393a3e7566a",
+      "size": 9084
+    },
+    {
+      "path": "patch/0704_00.sob",
+      "sha256": "f0dd600c6bc6163e884a2b55d6ee541c3434f4eda315d67a497b017154db87cd",
+      "size": 32810
+    },
+    {
+      "path": "patch/0704_01.sob",
+      "sha256": "fd150171751e29a91ea4814e863312c92f0c7f259b8eecde32927db76d775008",
+      "size": 39606
+    },
+    {
+      "path": "patch/0704_05.sob",
+      "sha256": "153f0ad2a95f4a6bf7bad89ce8df9e018a4a40e1fa03c8ad04dba44fc0618ce7",
+      "size": 45189
+    },
+    {
+      "path": "patch/0705_00.sob",
+      "sha256": "1511cf279c3b1aca44e3f5da931ab8fc16aa5bf25391ced734d9ac9da44f0f6d",
+      "size": 27818
+    },
+    {
+      "path": "patch/0705_01.sob",
+      "sha256": "984b63db4355438689a636d4f8743bc3655918224ab415a7e5614087f715edea",
+      "size": 24313
+    },
+    {
+      "path": "patch/0705_02.sob",
+      "sha256": "d13b0d2485266a627f43b589304547061ef243a4f81debc9577709a5411e7953",
+      "size": 54399
+    },
+    {
+      "path": "patch/0705_04.sob",
+      "sha256": "bf6eff547c4f46bb5af90ca62ce5f3d4b120e312e88e6783d3cedf945c18b405",
+      "size": 16335
+    },
+    {
+      "path": "patch/0707_00.sob",
+      "sha256": "794154448f5d79b869553bdcb59f073fc5f89a18d1a0cebb5b31d07c99019c56",
+      "size": 23407
+    },
+    {
+      "path": "patch/0708_00.sob",
+      "sha256": "94e14edecdad45f7db9372e2ab7b9d84849e767bc7f38056dc42988efeac12e9",
+      "size": 16607
+    },
+    {
+      "path": "patch/0709_00.sob",
+      "sha256": "1aed85ee8627714651425f6eaf0c4cb98eeb4250f0b30ed71c71f3cc4fb9c315",
+      "size": 24197
+    },
+    {
+      "path": "patch/0709_05.sob",
+      "sha256": "ed3a322519f473e71e611342609ef858b78af98fc34d63ef5611b41527dd671b",
+      "size": 23977
+    },
+    {
+      "path": "patch/0709_06.sob",
+      "sha256": "1498741011f0fa8f2babf2e94a0b38b81cdcbc492cfba1841e453885cd66b129",
+      "size": 75753
+    },
+    {
+      "path": "patch/0710_00.sob",
+      "sha256": "b8afd4ad121b2d03b56f5901953a17bbf0ae2b65c9293ec874439d97af6f8769",
+      "size": 11365
+    },
+    {
+      "path": "patch/0710_01.sob",
+      "sha256": "cdbc2050ce3406c75449c889072605d231fd586b17111eae1dd02144b2b8c643",
+      "size": 19575
+    },
+    {
+      "path": "patch/0711_00.sob",
+      "sha256": "a1f2038aa324c360f52270890f1f1377b9152e417253dfc8a603c19732854f3e",
+      "size": 19867
+    },
+    {
+      "path": "patch/0711_02.sob",
+      "sha256": "b86b155b56ef72f44901ac3ddf47e5105c65b4da911aeeca65bbf79b7257be7c",
+      "size": 19309
+    },
+    {
+      "path": "patch/0711_03.sob",
+      "sha256": "057b3b18014cc52b7272d7955cc1bbe83bf28fa9420a56fa9d613a99805e5261",
+      "size": 21608
+    },
+    {
+      "path": "patch/0712_00.sob",
+      "sha256": "00d0f1d5743594b56f077df2082088cff1f3fb4ae3db9dbdb2bc6347ad897d50",
+      "size": 16506
+    },
+    {
+      "path": "patch/0712_01.sob",
+      "sha256": "fca65d3df998901eed14aca09c1131a17d2889f9ef2088d022fa47c77e2e0e67",
+      "size": 83120
+    },
+    {
+      "path": "patch/0712_04s.sob",
+      "sha256": "aa68ca894e295e195b04b7f8bb9d31df952959f9854435bc616bda151aa19603",
+      "size": 38442
+    },
+    {
+      "path": "patch/0712_05.sob",
+      "sha256": "262014402d98bead291848900ebb3cba2b14839648e9b57ab160b6e3a81be89c",
+      "size": 25570
+    },
+    {
+      "path": "patch/0712_06.sob",
+      "sha256": "98503a5bcdaec758262ba534122c82b103c4161cc1aa4fdda0d4b798fcc31561",
+      "size": 26584
+    },
+    {
+      "path": "patch/0712_07.sob",
+      "sha256": "c48b6264479e3d35b063de20daf62e00eebd8f0cf5190ffa16dee573d773c3a4",
+      "size": 19901
+    },
+    {
+      "path": "patch/0712_08s.sob",
+      "sha256": "93e544808a8de683f78406ef8977086be35ea47fbccec0625cf84cdabb9ed996",
+      "size": 22038
+    },
+    {
+      "path": "patch/0714_00.sob",
+      "sha256": "ec6431499cd947c2cd6139717069a65c3136ee4f21b2672eae294c63aad0975b",
+      "size": 18399
+    },
+    {
+      "path": "patch/0714_01.sob",
+      "sha256": "5aa7f71aa1d1a460a3b8c895c9a885cfa5761abb9221a18c52496ed78b910ec8",
+      "size": 32256
+    },
+    {
+      "path": "patch/0714_02.sob",
+      "sha256": "9a69b99917c8a5251b28078287defce942b1ee83ee3d9da84224bed46e9a443c",
+      "size": 40227
+    },
+    {
+      "path": "patch/0714_03.sob",
+      "sha256": "5d0b16e5b09651564ffdacbadc2855e5f7b94514ee6bfb550f4811923451bb18",
+      "size": 19467
+    },
+    {
+      "path": "patch/0715_00.sob",
+      "sha256": "95afe6e27ca237c5fe6ab34bf81ee4d2b1488df53dcf7c9f114e18c2a47cc189",
+      "size": 13170
+    },
+    {
+      "path": "patch/0715_01.sob",
+      "sha256": "4b89e41c3a01d0d30bf49a8002aaf6bd6edfbdb9082dc6b37e17dcdfade274c7",
+      "size": 28232
+    },
+    {
+      "path": "patch/0715_02.sob",
+      "sha256": "bf8a716f70f37cd7d2d71c6be0b2b6b602475b4cd113825baf84db8bd32ff1a8",
+      "size": 34583
+    },
+    {
+      "path": "patch/0715_03.sob",
+      "sha256": "1bce0fc58d8018505375e655a031412b06c08c9222966d9de1f03e900c9815ef",
+      "size": 21941
+    },
+    {
+      "path": "patch/0715_04.sob",
+      "sha256": "45ecd7fdc5ee46a67d774e13b37802eff449fdb70f0f41c48c81cdd1191cffc4",
+      "size": 45477
+    },
+    {
+      "path": "patch/0716_00.sob",
+      "sha256": "57cee2f47b05ab5279a5a8ecb79a53dd426a73f04741023584eb3150d81d3319",
+      "size": 12693
+    },
+    {
+      "path": "patch/0716_01.sob",
+      "sha256": "dbeedb6ab4fdf1126829a6a6091178a399d594eda57454f22ab8507ea7f9c47b",
+      "size": 16938
+    },
+    {
+      "path": "patch/0716_02.sob",
+      "sha256": "928986b4b4d4f006f7cf629f60dd63df85c2dbd6a2e5154a74c4e8afc510242a",
+      "size": 27247
+    },
+    {
+      "path": "patch/0716_03.sob",
+      "sha256": "32ce0ba600132a5c4809828b7b7dea297e989bc5a56e97c14e5ca71605276332",
+      "size": 34597
+    },
+    {
+      "path": "patch/0720_00.sob",
+      "sha256": "b0e85780d300fea7e191328e8681fb2d4b0a14d78620b50fd82639eddb81e56c",
+      "size": 14995
+    },
+    {
+      "path": "patch/0720_01.sob",
+      "sha256": "077b010dc3a9974828f466874e9d0ad7ffb909a2c02c66804f8b5f24a4e3112c",
+      "size": 38172
+    },
+    {
+      "path": "patch/0720_02.sob",
+      "sha256": "e6dc9780976491a73d0768560d626bac10beee5348342659cbc142a43fd73707",
+      "size": 16333
+    },
+    {
+      "path": "patch/0722_00.sob",
+      "sha256": "99d3412a9cdf432123e7d0a1321648cf206385e14f6b8a6d3e768546017fd634",
+      "size": 31952
+    },
+    {
+      "path": "patch/0722_01.sob",
+      "sha256": "97e105bcd2a223f7da6a5a8b1875606c63fda1236929957f3dffa5dc1c0f5c17",
+      "size": 19869
+    },
+    {
+      "path": "patch/0722_02.sob",
+      "sha256": "3ead59dd742f3b2689fc4fd73c42f9e22cf9dff116e4ba8afae6808b4d5349c5",
+      "size": 29718
+    },
+    {
+      "path": "patch/0722_03.sob",
+      "sha256": "43ed5c13afcea8eb964d77be0d8ea645263c1a693a88cd3d53293e2369592adf",
+      "size": 43021
+    },
+    {
+      "path": "patch/0723_00.sob",
+      "sha256": "9055b4f1c38e284f00f8aee98f83d361d0736a99248bd7354e860c622495dbd9",
+      "size": 26050
+    },
+    {
+      "path": "patch/0723_01.sob",
+      "sha256": "001dc3e58dcfb1587049330b27aaee29c20fea5d8c07c4430ab988148d7ec080",
+      "size": 20087
+    },
+    {
+      "path": "patch/0723_02.sob",
+      "sha256": "1b79f5474da4e2afd44c5910bb3fdf8e5bdb74ea1c2900d6eae41abe486f8ecf",
+      "size": 22955
+    },
+    {
+      "path": "patch/0725_00.sob",
+      "sha256": "872b34cd6e736ded73d934095ed53924a0623e963609813db3dd2b2cdc0d9250",
+      "size": 86320
+    },
+    {
+      "path": "patch/0725_02.sob",
+      "sha256": "d9d9213724c349831cfc8f99436e0cdc2688e97df7efaaaca5da380af56e0d1a",
+      "size": 34470
+    },
+    {
+      "path": "patch/0728_00.sob",
+      "sha256": "07c5d07fa26c973c9eb60f48b16b6524c686a0bc1a3b2d97574d0327ccf0ed0b",
+      "size": 30351
+    },
+    {
+      "path": "patch/0728_01.sob",
+      "sha256": "b616826c3bdcb7af78f2042b78c2f1794fbcaee32c7704f40b6a19f6ab8e4607",
+      "size": 16672
+    },
+    {
+      "path": "patch/0728_02.sob",
+      "sha256": "b98a92fabdcf49cc048b2583f8691150e6854b79334c05836f9eaff77fa0e468",
+      "size": 17154
+    },
+    {
+      "path": "patch/0728_03.sob",
+      "sha256": "52647d0ccb4839e18c88a36c7e708b0aeb96b1d482509a7a7d0f72233dc7ad1d",
+      "size": 24555
+    },
+    {
+      "path": "patch/0729_00.sob",
+      "sha256": "fea96062c535043bbd33784c93a038eb8bfe43eacf34495fbae16d02ef1c0407",
+      "size": 40810
+    },
+    {
+      "path": "patch/0730_00.sob",
+      "sha256": "a1bb6219919a53dc0e05756492e16cac9a4820f13bef48ad47a457914e9f49ef",
+      "size": 89173
+    },
+    {
+      "path": "patch/0730_01.sob",
+      "sha256": "6946d646e9a2dd0e399131680b1074509041fc9dca04f5cf9bbbcba309abe7f4",
+      "size": 17211
+    },
+    {
+      "path": "patch/07_log.elg",
+      "sha256": "51ac5caee26ea93ea68d7f861764964d5235873303aa47a5c67dacdde28d8695",
+      "size": 11987
+    },
+    {
+      "path": "patch/0802_00.sob",
+      "sha256": "cc42a4a208288c84056528f4f15be5ce22de541cb941d8918a2688439353a7e4",
+      "size": 43519
+    },
+    {
+      "path": "patch/0802_01.sob",
+      "sha256": "7595feb4c1675229711811d3356e53a1e31419c1503b6522e9665f270b75ae81",
+      "size": 20409
+    },
+    {
+      "path": "patch/0802_02.sob",
+      "sha256": "91677154e8c09a91efd89bce0ff025aa854256307fde3b9e95bb6f8bf89e6a11",
+      "size": 13025
+    },
+    {
+      "path": "patch/0802_03.sob",
+      "sha256": "e005946f801b953484fd33f03a1c03e81dd3300b8b0cbaf2d79bf4f0f8400976",
+      "size": 65501
+    },
+    {
+      "path": "patch/0805_00.sob",
+      "sha256": "c8943490078e13340a0bbdb12c60d340595764e56ae2571dba1d8816760be44b",
+      "size": 34874
+    },
+    {
+      "path": "patch/0805_01.sob",
+      "sha256": "b0caa0b22a3d2499bbc1025e4d9cefbd7e1a615a54aac6c28145ebf68f68038c",
+      "size": 39943
+    },
+    {
+      "path": "patch/0805_02.sob",
+      "sha256": "109a3449b53d10009ea0c3935ac1b916c850a0cea5de640fd6359b01c6883f47",
+      "size": 32517
+    },
+    {
+      "path": "patch/0805_03.sob",
+      "sha256": "c76290784c209ff3a3c91c2ea6499d7d4f190d5e62b4cbf23a631023a1a0592b",
+      "size": 26270
+    },
+    {
+      "path": "patch/0805_04.sob",
+      "sha256": "bc14a627b59cd4527d67cb643b226f020f9f37fe88da92e0179aace478560a00",
+      "size": 26366
+    },
+    {
+      "path": "patch/0807_00.sob",
+      "sha256": "e062ce4f924cd5c1175b167dd098206522e556e39b03f1fa5c6ad5334233a8bd",
+      "size": 24525
+    },
+    {
+      "path": "patch/0810_00.sob",
+      "sha256": "e80c002ee61953154f3a61700949ad6cd98fc69ab0f333f7bfb8f335773adab3",
+      "size": 28301
+    },
+    {
+      "path": "patch/0810_01.sob",
+      "sha256": "de3096658cdb4521c103f139eaa5ace1ddaa9e3b4d041008f335d0d20bf8d45d",
+      "size": 29414
+    },
+    {
+      "path": "patch/0810_02.sob",
+      "sha256": "ce7ae6eba4d5ea12f287af616b11bbf81b4c6d5597ca2356dcf53976058f0684",
+      "size": 20386
+    },
+    {
+      "path": "patch/0810_03.sob",
+      "sha256": "54f76b8d746bf94de062dcdad5a12954fad91e14f71b6b03c732c0879cffc5c2",
+      "size": 40449
+    },
+    {
+      "path": "patch/0811_00.sob",
+      "sha256": "6781f147d1998fed1a8719a5d57783266799dce2860033cec60550d6c83db1dc",
+      "size": 35864
+    },
+    {
+      "path": "patch/0811_01.sob",
+      "sha256": "52988171d83fa5365f440bf64e69bb92911e54000d20e6dbdbb84352332ec84b",
+      "size": 39437
+    },
+    {
+      "path": "patch/0811_02.sob",
+      "sha256": "cb72da526c704dba31f68da597d3a0082ba3f28d00ded0c55950fe466b02bb64",
+      "size": 15626
+    },
+    {
+      "path": "patch/0811_03.sob",
+      "sha256": "7a3d7a1ccd1b283b4b60752489b0c25f45d4a1ba96c8372b3362364ed37a748b",
+      "size": 20301
+    },
+    {
+      "path": "patch/0811_04.sob",
+      "sha256": "e8bcb21c99dd38374afcb00ae89f22a2de431288bb38c55b26c5c66a14ef930a",
+      "size": 47768
+    },
+    {
+      "path": "patch/0811_05.sob",
+      "sha256": "b9c102b58b5269de30c110eccba083dbd89c1fbc7e909424f11420e249639a82",
+      "size": 25045
+    },
+    {
+      "path": "patch/0811_06.sob",
+      "sha256": "fc62ffcbb0e76bcc24a3864ee27f8a179fc99700b68e92bfcd137add409a681a",
+      "size": 23420
+    },
+    {
+      "path": "patch/0813_00.sob",
+      "sha256": "81401d5cbd0c976569955cb238e5f0bc445c7504c9257660c5bf80a1a4481505",
+      "size": 18164
+    },
+    {
+      "path": "patch/0813_01.sob",
+      "sha256": "c6ea34970aad5d2fb991d8b7f6f9dcdf3963a4ac15c63f8a4a89e002989c111f",
+      "size": 22520
+    },
+    {
+      "path": "patch/0813_02.sob",
+      "sha256": "384dcbd558c2ace2a8bbaa1abbffb142641f815d792fafb70cb0db3c464ba1fe",
+      "size": 35721
+    },
+    {
+      "path": "patch/0818_00.sob",
+      "sha256": "54d713ec4aa0350333da7f3c10b79ff323efe48a25c4f39d0591cd3bfc9375e1",
+      "size": 18732
+    },
+    {
+      "path": "patch/0818_01.sob",
+      "sha256": "38a48a5bec614e67f5f0c881eba9f00453b99ddc8b98fb0a942ced7eb94ed673",
+      "size": 12971
+    },
+    {
+      "path": "patch/0818_02.sob",
+      "sha256": "df2ce925b48f32ca778b2dba58cbe01178e7b2387d4f77a50504e7e88b4e888e",
+      "size": 31043
+    },
+    {
+      "path": "patch/0819_00.sob",
+      "sha256": "db6c070d9631b61873f5d5c9b6f42606d3500f8c044e529722e7984ec3fe50a9",
+      "size": 28598
+    },
+    {
+      "path": "patch/0819_01.sob",
+      "sha256": "8a81622431bd793e63737f2d05a6ebde7ff73683e134aece2400bef9183d08ae",
+      "size": 28578
+    },
+    {
+      "path": "patch/0819_02.sob",
+      "sha256": "36d2bedc1206048219bca1a03536140e95d249a8bd4fb76110f43abe9ac88858",
+      "size": 37204
+    },
+    {
+      "path": "patch/0819_03.sob",
+      "sha256": "77859f9396806fb68c0f95b87730fdd948832f8c55f5b19a515a0ab675f45ced",
+      "size": 39319
+    },
+    {
+      "path": "patch/0819_04.sob",
+      "sha256": "2f67b0073611374ee8d791bf23ff1069690888e880716562f60acbd53758c2a2",
+      "size": 69034
+    },
+    {
+      "path": "patch/0824_00.sob",
+      "sha256": "45da7aae82e0d10e59603ba93de01804749dd8aa01ae5af461c1c86e844fdf65",
+      "size": 84489
+    },
+    {
+      "path": "patch/0824_04.sob",
+      "sha256": "346a7a8d679c325a7c7f7168e639f78e37eef60b60deaec71addc15c7e4a4410",
+      "size": 23713
+    },
+    {
+      "path": "patch/0824_05.sob",
+      "sha256": "2344e7000ded1b3c0dea6add68d9cd0ed000dbdbe4245605a52a0a8663bbe91e",
+      "size": 26965
+    },
+    {
+      "path": "patch/0827_00.sob",
+      "sha256": "b7c119f432c3b85d9a5b805d5eee5dff94b3ec74132761409b4a4d1021bd7b64",
+      "size": 19915
+    },
+    {
+      "path": "patch/0831_00.sob",
+      "sha256": "d25bfa75c835ad22deda77243e14e82c3830cad38bba14023e6798c52ce56551",
+      "size": 32063
+    },
+    {
+      "path": "patch/0831_01.sob",
+      "sha256": "f84afcc3a409f7f2f3b73bd77f68396927ef3d07a5855c63fb363a469ed952ac",
+      "size": 10281
+    },
+    {
+      "path": "patch/08_sys.elg",
+      "sha256": "aa7315e881457ebe234043e11e657360f107fa5feac94be3f29b2808bd07b805",
+      "size": 11987
+    },
+    {
+      "path": "patch/0901_00.sob",
+      "sha256": "a9d4c2714c108e83af7b8a14011c6e7aa4594b71be85e9d975966037fc4b3a8d",
+      "size": 29562
+    },
+    {
+      "path": "patch/0901_01.sob",
+      "sha256": "26b2e97b4b6478ac1e77d76bfcb7883fbe6f22900e083ef0af6f766ec3dffcdf",
+      "size": 20028
+    },
+    {
+      "path": "patch/0901_02.sob",
+      "sha256": "aa3f1aaee385601b4f80a70300c51e0dfd47cc13c17ff89c3a8cc9a0e1a8b267",
+      "size": 31129
+    },
+    {
+      "path": "patch/0901_03.sob",
+      "sha256": "a6c51a6061bcc187a7d7065c1b165f1dc455c986fc16ed0497bbbf9c3bba4a82",
+      "size": 13710
+    },
+    {
+      "path": "patch/0902_00.sob",
+      "sha256": "642adc3152736a57ac5ce5b12259f294ceffdc16f6f8f0cab52b5aba4351aa1f",
+      "size": 18411
+    },
+    {
+      "path": "patch/0902_01.sob",
+      "sha256": "7bafd1b51260df7a745258272266c17e248c2e52be8c07f53111788b4a2ec81f",
+      "size": 30965
+    },
+    {
+      "path": "patch/0906_00.sob",
+      "sha256": "4d8bae8c09bb5dd2a2391fc6e27c968aad24b3bbb268d1bd7ea16ccdb72bc454",
+      "size": 47803
+    },
+    {
+      "path": "patch/0906_04.sob",
+      "sha256": "f6df3a6281e8d36d03de92f6a3126860651be0de0536bfd359e9e13588d2b1a4",
+      "size": 33713
+    },
+    {
+      "path": "patch/0906_05.sob",
+      "sha256": "d71b09cbccc51ce8479a8c07e3a36acb3cec5520f2e13d6b275afce7e31e5524",
+      "size": 18235
+    },
+    {
+      "path": "patch/0908_00.sob",
+      "sha256": "4d1dba61b031351c2dc4d2c0a6a69d35f5e8aecfabee06f433295f71f810636b",
+      "size": 45185
+    },
+    {
+      "path": "patch/0908_01.sob",
+      "sha256": "d1d965fed0e89d55b969a2ef663e31162e1b0a19f4d81c6f89f4161c96bd4fd3",
+      "size": 53784
+    },
+    {
+      "path": "patch/0910_00.sob",
+      "sha256": "cd65f70136eb650a0dae35723734e3352d64ff18722b6e7a9838c43919612f17",
+      "size": 49684
+    },
+    {
+      "path": "patch/0910_03.sob",
+      "sha256": "3d89e555e1b898612217fa7bf401c881a386b3987171c396def53885a3a65ca0",
+      "size": 40541
+    },
+    {
+      "path": "patch/0910_04.sob",
+      "sha256": "27f73d93597a0cb8d57fbfd30725f8f19bf5e9d0a2d35ecc059461694f46c8da",
+      "size": 56472
+    },
+    {
+      "path": "patch/0911_00.sob",
+      "sha256": "a284c080f2dc33549a3511dbc4a07a4e73b15a0850ab9dfedf7f6f465859a9e1",
+      "size": 102177
+    },
+    {
+      "path": "patch/0911_01.sob",
+      "sha256": "03081e65640a7244c767d5be44879527e0b83f393121efd19006521ae83901f9",
+      "size": 41764
+    },
+    {
+      "path": "patch/0912_00.sob",
+      "sha256": "669a9f12fcd0290beac3040873bc3e6aedddcae7e5b31329877d3af80cc57d6d",
+      "size": 14758
+    },
+    {
+      "path": "patch/0912_01.sob",
+      "sha256": "8a944e19e0ba81560726e65497a911f5b6c2f385e4212fe6faab4a79a1f7fa15",
+      "size": 41080
+    },
+    {
+      "path": "patch/0912_02.sob",
+      "sha256": "866bdc6893c5c803aa7b9a14140fe92894d3bcf9a215872c1aadd7e265645e40",
+      "size": 53690
+    },
+    {
+      "path": "patch/0912_03.sob",
+      "sha256": "bec44b997449e7eecfa03a871e7959515ab4f2ccaa08432f51680f70256a1e98",
+      "size": 9490
+    },
+    {
+      "path": "patch/0913_00.sob",
+      "sha256": "3a1c9c9b7f0985da9c92c83e9014f8f569b1d78d1b6a24b106cc6af50aa143f6",
+      "size": 18874
+    },
+    {
+      "path": "patch/0913_01.sob",
+      "sha256": "8a72bed4e461c9d5c217897cf9e7088e5fae3c84ecffb78ad2590a397b2945c4",
+      "size": 14572
+    },
+    {
+      "path": "patch/0915_00.sob",
+      "sha256": "7acd7f06e676fcd54834d4907c6e0598104d171debb5486dda07732f742c5f6e",
+      "size": 15010
+    },
+    {
+      "path": "patch/0915_01.sob",
+      "sha256": "8ce1d17f7f2a4a471e974a39e9942ace99a8a12cef3d3068c01f633929094583",
+      "size": 24504
+    },
+    {
+      "path": "patch/0915_02.sob",
+      "sha256": "114e694f160a98ed88fb43a5bd8a8576286b02745f3fd31b786a50cecfa7f7e1",
+      "size": 54337
+    },
+    {
+      "path": "patch/0916_00.sob",
+      "sha256": "085656b69f5067473f2afbe0fb9bcdc235d1a95b215a5ee1a9f5a7de3e1c6e83",
+      "size": 16144
+    },
+    {
+      "path": "patch/0917_00.sob",
+      "sha256": "dff1019d6afebbdf76a0e47833c7f733e0136c67750b7f633e15a4bcf6304753",
+      "size": 50328
+    },
+    {
+      "path": "patch/0918_00.sob",
+      "sha256": "2dc0cfbb80145373db073d0a7660cf1ccd9a5eeb24c273e61c90363173023c6b",
+      "size": 49716
+    },
+    {
+      "path": "patch/0918_01.sob",
+      "sha256": "d3a8aa4794284430a78b5f2a72bfab424d71047fd6df98f49b62e2c2a5c7a076",
+      "size": 68030
+    },
+    {
+      "path": "patch/0918_02.sob",
+      "sha256": "b20853084784c41a9ad327550d42ff4f84b0f1e6b198e27ed1827534dc380a34",
+      "size": 24427
+    },
+    {
+      "path": "patch/0918_03.sob",
+      "sha256": "1b7f53c48f9e37ef70fda6b3111a6243c76748d711c42bdcddc0857a97bb55a1",
+      "size": 49818
+    },
+    {
+      "path": "patch/0919_00.sob",
+      "sha256": "adade2d02b9cf2d9d65dfc4714539f8a04729037cb540cd91da4afa468a05528",
+      "size": 21983
+    },
+    {
+      "path": "patch/0919_01.sob",
+      "sha256": "da058969467e4a98bdb239d650da133dbc9e1089284b0bfca07b9c1ff502e4d2",
+      "size": 48756
+    },
+    {
+      "path": "patch/APP_CFG.DAT",
+      "sha256": "41015d92ae068d8c05d863366396d13597c07e51aa01979f2a6502f791c2da06",
+      "size": 168
+    },
+    {
+      "path": "patch/GAMEDATA.DAT",
+      "sha256": "70276773f8ec6958bb083d1da6f92e6e35cd9e8102207d5ec6cbec3d29823d03",
+      "size": 406
+    },
+    {
+      "path": "patch/TEXT_LOG.DAT",
+      "sha256": "ab4d807e406b7ade32c7648e08359f59781de04734e30d932cc3a3936d8e009a",
+      "size": 3839
+    },
+    {
+      "path": "patch/advinit.sob",
+      "sha256": "c942ea2126b4c21ee4ae19d354ad0dec5e511c83d0788f205cb3c8878312ffa8",
+      "size": 8932
+    },
+    {
+      "path": "patch/ani_fire.sob",
+      "sha256": "62061af07636c741d46745644516f51865dacb55e60df9a1c9d72e2df525e9e9",
+      "size": 1027
+    },
+    {
+      "path": "patch/ani_hit.sob",
+      "sha256": "feb8c3162dee7dd8be5c09e256707eb786765ce238221638448f00d440d868be",
+      "size": 3074
+    },
+    {
+      "path": "patch/ani_magic1in.sob",
+      "sha256": "a75af216d80d5a639ca6c9c6d44a130ad04baf4542fd06688db9c6d420c378ef",
+      "size": 2766
+    },
+    {
+      "path": "patch/ani_magic1out.sob",
+      "sha256": "eaa84a3b0e2ad9cee5ca8aa164924df8b8249cecadc3bc5c245da0c8479cfb34",
+      "size": 1108
+    },
+    {
+      "path": "patch/ani_magic2in.sob",
+      "sha256": "72f0ace22bd352c21d28cc112bf103327ae33e06e832196bfe6373a641f1a5fd",
+      "size": 2766
+    },
+    {
+      "path": "patch/ani_magic2out.sob",
+      "sha256": "7ff5f175f1c4840e935a8bfa14c216ddc0393ea30fb6f913cb7dceb36ab237eb",
+      "size": 1108
+    },
+    {
+      "path": "patch/ani_magic3in.sob",
+      "sha256": "63c831590c44b69f8c33216c18f4c87aaf865da2213a25cf1cb4d6c8a896612e",
+      "size": 1149
+    },
+    {
+      "path": "patch/ani_magic3out.sob",
+      "sha256": "7840a39eef9a2a257d43632c3dbf0fbeb17839a7b98670177b30e9b3dcb7a9d9",
+      "size": 136
+    },
+    {
+      "path": "patch/ani_shinein.sob",
+      "sha256": "31e3363d1a0ac3107493b17afff40224c1e8e959943986c0a8f48007e7699490",
+      "size": 1456
+    },
+    {
+      "path": "patch/ani_shineout.sob",
+      "sha256": "3a9af69794ba5a9088866d66292b57fdf9b7ce3d6b082a1535c6e220da4ea64e",
+      "size": 232
+    },
+    {
+      "path": "patch/ani_sparkin.sob",
+      "sha256": "57b0a2ab9f27ac6c6c50c539416ca5b4b13f811179134e5b7e28419b5e1aad66",
+      "size": 1148
+    },
+    {
+      "path": "patch/ani_sparkout.sob",
+      "sha256": "57bc84f2b5a653da6ef2a34f48e4f00aaa856640a9b62d567addee445f34fdca",
+      "size": 136
+    },
+    {
+      "path": "patch/asa_0630.sob",
+      "sha256": "56310a7066bb4f45786a68c1d651da8fc13963c588aacb7678a103f2c0cbbbda",
+      "size": 64365
+    },
+    {
+      "path": "patch/cf_anti.elg",
+      "sha256": "1cc9ac648d686569f7b06269e75d48cf22426ece680e12a298d0f830e7790729",
+      "size": 31027
+    },
+    {
+      "path": "patch/cf_aoff.elg",
+      "sha256": "9a44ed968a7529db81a3118c78ebdc52b62fb04bf90a26a7b88a74ae72dc2150",
+      "size": 12115
+    },
+    {
+      "path": "patch/cf_aon.elg",
+      "sha256": "56d5d18c028348a9cc88057ae2eb4f16f59a9dd2a7db48923949544b0836b846",
+      "size": 12115
+    },
+    {
+      "path": "patch/cf_bgm.elg",
+      "sha256": "c2ab11c7a108a0da93314d1d1e6a22a8416a647ef2897ff4531a576b6e4d11b5",
+      "size": 19603
+    },
+    {
+      "path": "patch/cf_bgmdn.elg",
+      "sha256": "c5f7977942f794f44ec77fcdabedbfe4122f82699cfc48374f0c0133944c37c6",
+      "size": 54423
+    },
+    {
+      "path": "patch/cf_bold.elg",
+      "sha256": "a937d86072c2e83f774e22b06d774697559ce8f5c0a10fe5dcdaef0a85fdfc52",
+      "size": 13891
+    },
+    {
+      "path": "patch/cf_dfrm.elg",
+      "sha256": "7e9d5c4dbe8afe1cc19e9a0260ada721b8dc77c0f3edeb336b22d4142eb5bf6f",
+      "size": 23411
+    },
+    {
+      "path": "patch/cf_disp1.elg",
+      "sha256": "caf7a28e741e9506177dd005c06d1f60cf67f978be9aac3e4b38a9a14e3f1dbb",
+      "size": 22483
+    },
+    {
+      "path": "patch/cf_disp2.elg",
+      "sha256": "8313a95a6a563e740400f91aedf16f53db8b11de0e62fe084d342fcf405e0ecc",
+      "size": 22483
+    },
+    {
+      "path": "patch/cf_edge1.elg",
+      "sha256": "c3d55bf62e499b6cb3209b95911f97911381c526d7e9e816f4084d3f6d1bd1be",
+      "size": 34615
+    },
+    {
+      "path": "patch/cf_edge2.elg",
+      "sha256": "93e2dc9f1e4a26b65bca1fcf5ad8aba456ea05384b6161d3607e4bc627dc0d2e",
+      "size": 34615
+    },
+    {
+      "path": "patch/cf_edge3.elg",
+      "sha256": "38f0baf6b9ef044a1c908fb31fd15133adc1ece7a26d3d5a5e23ac7352e1aa81",
+      "size": 34615
+    },
+    {
+      "path": "patch/cf_efct1.elg",
+      "sha256": "852ff85ebe7d9b4436f47c1157e3f2ffb62900261892a5e46534eb1c64d556a0",
+      "size": 22483
+    },
+    {
+      "path": "patch/cf_efct2.elg",
+      "sha256": "c1ee873aaf9c1cedfbac145f38eb7559c1a7441af9f131cc38e01a9bd9e8f400",
+      "size": 22483
+    },
+    {
+      "path": "patch/cf_init.elg",
+      "sha256": "c9c4667edf36a67e2d64d34261e5106cc1139abd456010d7faa99380aea73378",
+      "size": 38579
+    },
+    {
+      "path": "patch/cf_nwait.elg",
+      "sha256": "618d599aff9990d5a306ef1db912f6b41974fe9ed8c492bc208e7c253fec31d3",
+      "size": 20419
+    },
+    {
+      "path": "patch/cf_off12.elg",
+      "sha256": "2ad49302ed2ac9ce7920a7594379ce23933114c03509e894e74d661c64f72dd4",
+      "size": 22483
+    },
+    {
+      "path": "patch/cf_off22.elg",
+      "sha256": "960b63ab77b7eed6587052051fb6046e8aed2beb9a6c2380431607a28e30cb52",
+      "size": 16147
+    },
+    {
+      "path": "patch/cf_on11.elg",
+      "sha256": "716203cb6e59600695d807305ffb2e61dd7459724db3456a7ae4b4b174d609a6",
+      "size": 22483
+    },
+    {
+      "path": "patch/cf_on21.elg",
+      "sha256": "ade7251f78944535edcdb2b8f920220af92a5b506b404d03294278faab1b7ddf",
+      "size": 16147
+    },
+    {
+      "path": "patch/cf_page1.elg",
+      "sha256": "2fd2d4f119f131e608e5dc2571f65e34e7bf39ba0c4dfef021308ba50a4a5c73",
+      "size": 116767
+    },
+    {
+      "path": "patch/cf_page2.elg",
+      "sha256": "d207510c08b46ba8e519ae87461c338014ad2e67c9569bc698cf47321462d294",
+      "size": 117375
+    },
+    {
+      "path": "patch/cf_page3.elg",
+      "sha256": "4f5f700e660e4255b637625e7478922bb8d139f63f689caa22d117b864ccbf53",
+      "size": 66147
+    },
+    {
+      "path": "patch/cf_ret.elg",
+      "sha256": "2c33a74bb9ff48428531936b43324a8ce871d305e349df0d69721bdacdd2be65",
+      "size": 38579
+    },
+    {
+      "path": "patch/cf_se.elg",
+      "sha256": "41cd50749fe9707b3b235c780f09a957296634e05b55fac8aca0c875ec109a8d",
+      "size": 19603
+    },
+    {
+      "path": "patch/cf_skip1.elg",
+      "sha256": "86861340771149ab9c316760381215d7ac27d90461b9001e44a2a267fc1bbb2e",
+      "size": 16147
+    },
+    {
+      "path": "patch/cf_skip2.elg",
+      "sha256": "093bc371ee09547f1caf8e14b630f4ea111eb14e78808f26745b49d172290a33",
+      "size": 16147
+    },
+    {
+      "path": "patch/cf_sskp1.elg",
+      "sha256": "5b03daf7a3182ac068736c1d13b9d738f7b8b1d2ea717631ebfb8cd1763c2227",
+      "size": 16147
+    },
+    {
+      "path": "patch/cf_sskp2.elg",
+      "sha256": "e93c562dad6a5a86ac9e5ec0c145462c54e893ca9257c8e8e97011f43eb3c674",
+      "size": 16147
+    },
+    {
+      "path": "patch/cf_sysse.elg",
+      "sha256": "cf01cddb2dc3e50df608141f1a9baa45ced62ca954ca3dcdf756a0265c9dc7a5",
+      "size": 27763
+    },
+    {
+      "path": "patch/cf_test.elg",
+      "sha256": "d398a4b79463c488f466c66139b97fc1c362cff2e90a02e269477f033a1c418e",
+      "size": 16147
+    },
+    {
+      "path": "patch/cf_vcmn.elg",
+      "sha256": "112352e10175f2c168e25226633fd084d2390e75202e1583aeefdbe12c58aa95",
+      "size": 41367
+    },
+    {
+      "path": "patch/cf_voice.elg",
+      "sha256": "d29bdffc7aa95f5ca87581d0c96a19e39c1ae6514d99466a55cc54e695246450",
+      "size": 15523
+    },
+    {
+      "path": "patch/cf_vstop.elg",
+      "sha256": "13452fca7900df33f8f340da6b5416bbe819d4e1a09e5b06c009c73c48cd72d9",
+      "size": 44903
+    },
+    {
+      "path": "patch/cfg1_bg.elg",
+      "sha256": "bb112fde4cfb509bd682b27fcf67cc1782c2e6cdd04c7148f149e39bf852a096",
+      "size": 1440127
+    },
+    {
+      "path": "patch/cfg2_bg.elg",
+      "sha256": "73aaed1fbe38244d845c93de9c147ca2af430c2b3e97f4da17a75dfe64e85228",
+      "size": 1440127
+    },
+    {
+      "path": "patch/chrview.sob",
+      "sha256": "9a0a1948f81409d72a24550c203fa9e75f6d52470338faa7c7ce2c8a41a68624",
+      "size": 43681
+    },
+    {
+      "path": "patch/cl_d0.elg",
+      "sha256": "26d9689e555b7891d6e2d85367b3ffa65579b49f8a2a38d0476e17f6c9e96b70",
+      "size": 56183
+    },
+    {
+      "path": "patch/cl_d1.elg",
+      "sha256": "a51c7c2ff25050f0b86fc8cf14a95ae3308716cc43fe0b8549b1874c808544ec",
+      "size": 56183
+    },
+    {
+      "path": "patch/cl_d2.elg",
+      "sha256": "56fcc9ae2a66544a7d3fc2e8b4186fad7189f9b0670d2370cd2ebe0c475438c9",
+      "size": 56183
+    },
+    {
+      "path": "patch/cl_day0.elg",
+      "sha256": "c0d6981224896c4275b8c7d0532ab814ae67dce643e6ec32facf81741917bafe",
+      "size": 3119
+    },
+    {
+      "path": "patch/cl_day1.elg",
+      "sha256": "c0d6981224896c4275b8c7d0532ab814ae67dce643e6ec32facf81741917bafe",
+      "size": 3119
+    },
+    {
+      "path": "patch/cl_day2.elg",
+      "sha256": "c0d6981224896c4275b8c7d0532ab814ae67dce643e6ec32facf81741917bafe",
+      "size": 3119
+    },
+    {
+      "path": "patch/cl_m0.elg",
+      "sha256": "522568f636edbdc3ae028fc24294eb2daa044f9ce29433814b01bf5695a10d44",
+      "size": 139139
+    },
+    {
+      "path": "patch/cl_m1.elg",
+      "sha256": "5a5f922c384ece9e96119817b65f72d4d5b391523951e85258af86b0cdbdbe7e",
+      "size": 139139
+    },
+    {
+      "path": "patch/cl_m2.elg",
+      "sha256": "3565c0e5534ec72c4caa7f9e13ed39fada42aa42e8911720e1b6bd4d489c8fda",
+      "size": 139139
+    },
+    {
+      "path": "patch/cl_w0.elg",
+      "sha256": "680332d6b6dd2cf5e4fdcf2a382ff05f5ef4745318f66e1693088d482378cd78",
+      "size": 108895
+    },
+    {
+      "path": "patch/cl_w2.elg",
+      "sha256": "1a2a3a081f4c3b0b32d5ff1ecb8ea671e73c04f5a14fe0c421c6b12c662176e5",
+      "size": 108895
+    },
+    {
+      "path": "patch/cm_bg.elg",
+      "sha256": "57b6a6f484f5c539e850de9bbf2bd35ffe401de3e9b5db5c32f85f3923d07b9e",
+      "size": 178428
+    },
+    {
+      "path": "patch/cm_ok.elg",
+      "sha256": "8b2f2289ffa808992701ade51ea13e106d53eab83f8ac6ac40ea3ed4c2607455",
+      "size": 20179
+    },
+    {
+      "path": "patch/config.dat",
+      "sha256": "7a997dc6e8a2af65c49719707c912841c1abd8090473713319d12c3418ed1151",
+      "size": 10636
+    },
+    {
+      "path": "patch/config1.sob",
+      "sha256": "5c10d156b051d10d60f3e4688f7746d00d6c9fdd5aa96f723bf0bc697b81de7a",
+      "size": 57539
+    },
+    {
+      "path": "patch/config2.sob",
+      "sha256": "5e7f18c82277085cea75039af17de31af9d2ed06cc854dda39f3bf2898c61f14",
+      "size": 55051
+    },
+    {
+      "path": "patch/cs0614_05c.sob",
+      "sha256": "146e5ee809be98b2c1648e4300ec0a429593161958e0fa4684dbbf2fc0b3658b",
+      "size": 41515
+    },
+    {
+      "path": "patch/cs0624_00.sob",
+      "sha256": "e29ed481343cb7815036d768307c11f9406650581d5d84c9a180bd4e5d394e5a",
+      "size": 48645
+    },
+    {
+      "path": "patch/cs0629_03f.sob",
+      "sha256": "b770f473faec5283aaeeae5c23a2cfaa2aaaceb925a33a818596517a1bb791fd",
+      "size": 86258
+    },
+    {
+      "path": "patch/cs0629_03g.sob",
+      "sha256": "c08e570cfa556a684f0f046e7ccfcc3d57129bb378dc85133a985dadc3aa662e",
+      "size": 93288
+    },
+    {
+      "path": "patch/cs0705_03f.sob",
+      "sha256": "3ef08dc55c3643d2e9ff05ceefe18f1f1cb16b084804cf77a28453a18f15216b",
+      "size": 106579
+    },
+    {
+      "path": "patch/cs0706_01f.sob",
+      "sha256": "205ef82caddf7fb6314dec46222f0023ff42c9fcfe9604881f2901c93784156e",
+      "size": 17716
+    },
+    {
+      "path": "patch/cs0707_00g.sob",
+      "sha256": "23cb1b9bd5ef5eb09afc5725bc81cee91d4a3f6eaf3bfdfcc31f9e82ffeef91e",
+      "size": 25010
+    },
+    {
+      "path": "patch/cs0709_01f.sob",
+      "sha256": "9e2af23f4e6c35dcb8715449e40d07c19b7ba6e875d275554cde255ad03238d0",
+      "size": 50852
+    },
+    {
+      "path": "patch/cs0710_01e.sob",
+      "sha256": "5a353bbab94b03d3612c35d5119855848b880a76914646cc03183616c04b2a6e",
+      "size": 53406
+    },
+    {
+      "path": "patch/cs0710_02f.sob",
+      "sha256": "f594e76c6db71a7ec36a132a616127976b46bfa7b8b9ca39a1383b58222e1c19",
+      "size": 45446
+    },
+    {
+      "path": "patch/cs0710_03f.sob",
+      "sha256": "6c425e96609eb9a8e335659b87520c85d278b5cf4a6d5c0c56eec5ad4b454f54",
+      "size": 48535
+    },
+    {
+      "path": "patch/cs0712_00f.sob",
+      "sha256": "dc84475b5095a7d710b2585ec80608b6d00843b2113f996051bec3d4d7f44310",
+      "size": 26825
+    },
+    {
+      "path": "patch/cs0715_00h.sob",
+      "sha256": "5cc3f02ee660c853045bc00e7ac173aeb7de49790a71c7add96715505c9b513a",
+      "size": 19467
+    },
+    {
+      "path": "patch/cs0715_02g.sob",
+      "sha256": "050e2620436980e3611c6183d857c4f44d3988083ed946bd00651866bccf2a14",
+      "size": 81521
+    },
+    {
+      "path": "patch/cs0715_02h.sob",
+      "sha256": "df45bdf0639debdd5954eb3f11e9a25f5f08f61b2ca6edd3f3a9239bdbd2154f",
+      "size": 44676
+    },
+    {
+      "path": "patch/cs0716_00g.sob",
+      "sha256": "ab98672ea7ad0b829064624d033165bc890426785720b39a4be8987ce7cb9e0f",
+      "size": 16230
+    },
+    {
+      "path": "patch/cs0717_01.sob",
+      "sha256": "d38d6302d377f29774379845d3f97bec199c198882291c7105fb179b161971a7",
+      "size": 101164
+    },
+    {
+      "path": "patch/cs0718_01g.sob",
+      "sha256": "8e50fedb83e89bd85eadc98679a042a4c98eaef0c3537309d538eb8ade68c316",
+      "size": 49319
+    },
+    {
+      "path": "patch/cs0723_01f.sob",
+      "sha256": "9773c40e3e7a58e7fd29463bee0f2f3cb77de1499088422b163c7f0032e7da33",
+      "size": 43878
+    },
+    {
+      "path": "patch/cs0728_01f.sob",
+      "sha256": "bcac18de733afcf6aa2b50b47cd3bc8fbb1e4a6974e740796c71bbeb1405bda9",
+      "size": 37443
+    },
+    {
+      "path": "patch/cs0805_01g.sob",
+      "sha256": "40d04bb8c2c3900a1c4b150c0eaaf0d5f26caf34c00652b5fcb45de60f49ae6f",
+      "size": 34561
+    },
+    {
+      "path": "patch/cs0805_02a.sob",
+      "sha256": "ae3e1ab949643fce37b87d8d648b8e650d2f8b80f49d9790846a85386f98714c",
+      "size": 36774
+    },
+    {
+      "path": "patch/cs0805_02f.sob",
+      "sha256": "880908be8c2e6f06ea130d7fbfbc578baaf6a978bb03f352461896781b2d7abf",
+      "size": 70802
+    },
+    {
+      "path": "patch/cs0805_02g.sob",
+      "sha256": "0e5234574e376daf56207065a8de725478af4078f1bf45005d7fc37dc15d1e6d",
+      "size": 50928
+    },
+    {
+      "path": "patch/cs0811_01f.sob",
+      "sha256": "21149219111c81f67fa258349ae760db1cee02c13b78a2592f5f0343a7e6ab6f",
+      "size": 49845
+    },
+    {
+      "path": "patch/cs0811_02g.sob",
+      "sha256": "734903b23d0db7f7d2875ea369d83a957185ffaaacbb1b9129e5555ddf85eada",
+      "size": 48908
+    },
+    {
+      "path": "patch/cs0812_01f.sob",
+      "sha256": "7e2faaca6ffd6d345619be40aeaa7612bcf50455d867652611a4a43adde0ca2d",
+      "size": 43939
+    },
+    {
+      "path": "patch/cs0813_01g.sob",
+      "sha256": "da3f5b6551f3b473ba1c419b9400283101e4886c04502f9295fa451892880c28",
+      "size": 75758
+    },
+    {
+      "path": "patch/cs0814_01g.sob",
+      "sha256": "0c01673f8c125f367fb4acccdb23e9c7082016b0707c049042d6276ce9b8d733",
+      "size": 51630
+    },
+    {
+      "path": "patch/cs0818_01f.sob",
+      "sha256": "28d9552fe068474e73df8788040536ccb1b932a680cff6f556cb90a2b373c2e5",
+      "size": 81781
+    },
+    {
+      "path": "patch/cs0818_01g.sob",
+      "sha256": "320016e0fe7494e903d65f694ae5626c56a038a579403a78e46670f92c617a18",
+      "size": 31765
+    },
+    {
+      "path": "patch/cs0819_01f.sob",
+      "sha256": "765687f7780c4f91ecba1d4710dd342f488017fa1d958cfc65f9b5fdeb5aacdf",
+      "size": 74238
+    },
+    {
+      "path": "patch/cs0824_01f.sob",
+      "sha256": "c52f7f9960de80620d3062e27610f0f839ecddddde0c8f9ff20d953f8f572cb1",
+      "size": 39062
+    },
+    {
+      "path": "patch/cs0825_01f.sob",
+      "sha256": "baf733290dc2064de50eca1b846a176c0f250764d54a7776ddde1abee80857a0",
+      "size": 18738
+    },
+    {
+      "path": "patch/cs0827_01g.sob",
+      "sha256": "f48f02189610ab11044fda44f286fbd7708fae87a81f57bfc4049b5e323c09eb",
+      "size": 69237
+    },
+    {
+      "path": "patch/cs0831_01b.sob",
+      "sha256": "8b086c7d4f0814cebdc7795be8894d41ae6a466d6725db857066535a679889fa",
+      "size": 49467
+    },
+    {
+      "path": "patch/cs0831_01d.sob",
+      "sha256": "f209bf84cc806afb59a6a4d63ab065afaa1c9c37b2b9393aff5723d99d703974",
+      "size": 25858
+    },
+    {
+      "path": "patch/cs0903_01e.sob",
+      "sha256": "98f066e23690bb08e441cd8a38475ce1e15df8530b4b388a2bee0476f8a67c32",
+      "size": 17984
+    },
+    {
+      "path": "patch/cs0903_01g.sob",
+      "sha256": "a124f48b933ffe7f5d19846834ba93d278b09a34fa0491c550d353702b8c6c59",
+      "size": 123675
+    },
+    {
+      "path": "patch/cs0904_01e.sob",
+      "sha256": "e1f3cb612bb99eb00f58b2d07eef823b8c21ee7cb679bc9cc33293055a52c119",
+      "size": 50661
+    },
+    {
+      "path": "patch/cs0906_01dg.sob",
+      "sha256": "7a9a55b3a759801abe488dd74e8a5eed57cea028d2634a9d3d8cd72af5a25a40",
+      "size": 56243
+    },
+    {
+      "path": "patch/cs0906_01f.sob",
+      "sha256": "b8e81345ea4d7a8c7e7b0cfab30c9196106bb0f5c6664b43527a02ca57131603",
+      "size": 73678
+    },
+    {
+      "path": "patch/cs0907_01f.sob",
+      "sha256": "6fb3345e00b011475f1d3ec28af8908df02dc5ac68fed85f0c03b3c52544d44d",
+      "size": 22027
+    },
+    {
+      "path": "patch/cs0909_01f.sob",
+      "sha256": "5f815e39c4987e69ae4bf730cea688e52d48db2805ade01dd3536bfdba6e6dd4",
+      "size": 32785
+    },
+    {
+      "path": "patch/cs0910_01f.sob",
+      "sha256": "afe8526700ba660b9cf3b83825da41203479d347aa331959f912671e02c54621",
+      "size": 26991
+    },
+    {
+      "path": "patch/cs0910_01g.sob",
+      "sha256": "4a337345f53663b59430000a8f39a56cd99b555846882324eecf9898b415d4e2",
+      "size": 41110
+    },
+    {
+      "path": "patch/cs0911_01e.sob",
+      "sha256": "74aaa21bb76ff9d96092ab79d3279793eb936a915d909100753a14728391c2a7",
+      "size": 75580
+    },
+    {
+      "path": "patch/cs0911_01f.sob",
+      "sha256": "9938af2b70a1f71399b4b6349b54c4b0428722edc7d448da32ce50a4c93936dc",
+      "size": 48178
+    },
+    {
+      "path": "patch/cs0912_01g.sob",
+      "sha256": "3666a67c6a1ea3fff4e0bd9b28245eb39a82e96c2e3b0e5757c3d3740c1ae940",
+      "size": 20812
+    },
+    {
+      "path": "patch/cs0913_02b.sob",
+      "sha256": "f49f8cdb6dce2e43f4fef1e79c2be675d578ec4c87288a7d650ed60ced61285d",
+      "size": 35283
+    },
+    {
+      "path": "patch/cs0916_01d.sob",
+      "sha256": "4ad0ba58d0236dc84bb8c14ff70cd9a15fce69411c3b0b6ee0730bbda9ec77df",
+      "size": 52653
+    },
+    {
+      "path": "patch/cs0919_01a.sob",
+      "sha256": "b421596695ada94b7ae2e9b7fc32f19fbb5c934a34471d464813338b14fb7402",
+      "size": 37846
+    },
+    {
+      "path": "patch/cs0921_01a.sob",
+      "sha256": "0faf69051898d3edb9a390fb95c0b0ee197697db971b2bb46952bcc1eaa0182f",
+      "size": 63267
+    },
+    {
+      "path": "patch/cs0921_02a.sob",
+      "sha256": "07aabc118d74857b0893925c0dd7082f5fdd06c4969cbb46fc2b005a48368f58",
+      "size": 41637
+    },
+    {
+      "path": "patch/cs0922_01a.sob",
+      "sha256": "72489b8d45440f252bffe23f7b626dd6dcbbc749fbc5518d987697f3557cb544",
+      "size": 57325
+    },
+    {
+      "path": "patch/cs0922_02a.sob",
+      "sha256": "84c487e096442abdf1e5a9022447bf64199053b4ce0dc97e2d92330f2310ce1d",
+      "size": 46955
+    },
+    {
+      "path": "patch/cs0923_01a.sob",
+      "sha256": "c140b4519fb9c69067c028d8aa43a243c140e8f98bbbfa1f1c42a4360fbdaeb6",
+      "size": 57376
+    },
+    {
+      "path": "patch/cs0924_01a.sob",
+      "sha256": "c6620e1624bfe04482c04bd07b578e751faad35a0b2c9f619d5449c000b168c4",
+      "size": 49882
+    },
+    {
+      "path": "patch/day_0617.sob",
+      "sha256": "040f15e1026f9999ad8b6c8a3b05ac2d21e12e6d6cdd1f4b6b79798d0c9498ee",
+      "size": 74569
+    },
+    {
+      "path": "patch/day_0618.sob",
+      "sha256": "7ab2f3bab849cfd6f75dbe704e094423a682bd911b0842e782fe227663aa4c67",
+      "size": 107744
+    },
+    {
+      "path": "patch/day_0621.sob",
+      "sha256": "73490358dbd624d24097ab093c6cb19ae904345eafe70305d92c60b65b54618a",
+      "size": 11844
+    },
+    {
+      "path": "patch/day_0622.sob",
+      "sha256": "62be4ce3a293cab301c802204f9e3b3a58607e60958a5c273537f09a9e79883b",
+      "size": 96407
+    },
+    {
+      "path": "patch/day_0623.sob",
+      "sha256": "680e8067d84952548d31a56372e04761e251dcf431274e57410c50afd7da502c",
+      "size": 134042
+    },
+    {
+      "path": "patch/day_0624.sob",
+      "sha256": "2bc0018d9803d43dc60cea3732e7d5f9e5947221459e301931780ee72fb5b51d",
+      "size": 124517
+    },
+    {
+      "path": "patch/day_0625.sob",
+      "sha256": "5ba3bc38884114fdb110bca78034991fb33cdddde49ba5460c7301ccf514f78c",
+      "size": 201122
+    },
+    {
+      "path": "patch/day_0626c.sob",
+      "sha256": "b5ffa3b52f3574fc2d29871728243c912f85f93fadf4e3aaeccb6e20c1eaa18e",
+      "size": 54669
+    },
+    {
+      "path": "patch/day_0627.sob",
+      "sha256": "e50a324c7aa391f48bc4e3d01963c1eee1bbda8c53022e73965e883838a432e2",
+      "size": 55172
+    },
+    {
+      "path": "patch/day_0628.sob",
+      "sha256": "898a5673946549cb25fdca0643683f21bf3ec3671e3043f30b2da1cb4c4bb19b",
+      "size": 100970
+    },
+    {
+      "path": "patch/day_0629.sob",
+      "sha256": "53d9030ed7f492bd13ade5f8837e81b904e073655c7af583759d65bdbafe12a6",
+      "size": 98879
+    },
+    {
+      "path": "patch/day_0630.sob",
+      "sha256": "a247baf143159126791a1ed0f44fd8f1aaea1d74828d8fcd1ac4670c02a163d0",
+      "size": 85806
+    },
+    {
+      "path": "patch/day_0701.sob",
+      "sha256": "36bb3bf9a7ab146762593fde031c65601ebcd54b6dd470b2d57760fc83d95642",
+      "size": 91085
+    },
+    {
+      "path": "patch/day_0702.sob",
+      "sha256": "083fe58b370530848786aa01589ab57815a0842c32a3537c1d7ed0221b66a5a0",
+      "size": 140797
+    },
+    {
+      "path": "patch/day_0703.sob",
+      "sha256": "1c42ec775fdbf7dab525bd72dce1db4cd68a6f54385a0a9fd7da634122b8b3c0",
+      "size": 86238
+    },
+    {
+      "path": "patch/day_0704.sob",
+      "sha256": "248117880853ac44e5d0f793c6c218bf4057671ec64d159f8d988e846f419688",
+      "size": 55410
+    },
+    {
+      "path": "patch/day_0705.sob",
+      "sha256": "ee7f5b7aebb883b7f1a90f1214578ed836965262e0c285ec1a4f4f88365e2f14",
+      "size": 102295
+    },
+    {
+      "path": "patch/day_0706.sob",
+      "sha256": "d87596b5139b2d320680470071e077c02b97060a68f373a75cb691beaca9f47a",
+      "size": 67869
+    },
+    {
+      "path": "patch/day_0707.sob",
+      "sha256": "c67c8c28cc123a2b260d7a9374bb5fdbf9f287a041ebdaa0e167121dfa2f7d7d",
+      "size": 29650
+    },
+    {
+      "path": "patch/day_0708.sob",
+      "sha256": "7bf6e9413666928228b2899560b8bb56df372d874065a0d8e1502b26f166dbfa",
+      "size": 52647
+    },
+    {
+      "path": "patch/day_0709.sob",
+      "sha256": "532bcdc7b60651157969a9d3f75a58e70ddac7c56f681c0bf74e9bf3b35911dd",
+      "size": 214499
+    },
+    {
+      "path": "patch/day_0710.sob",
+      "sha256": "c92313d0a54eacd2b8f920330a86290c428be0f117978fb7d676206abaee17a7",
+      "size": 107198
+    },
+    {
+      "path": "patch/day_0711.sob",
+      "sha256": "93803d5159e07d4784718bac4a40e80f442443d3e119430579c5d5a64027025e",
+      "size": 16926
+    },
+    {
+      "path": "patch/day_0712.sob",
+      "sha256": "ea4581e0991585f64f618122deab3ff11c77a18f7522572a5290a96e8758e55e",
+      "size": 14975
+    },
+    {
+      "path": "patch/day_0713.sob",
+      "sha256": "dce2ee5be21d95035f71d023adf20f479049c449151ae1f057bd37531f01644e",
+      "size": 108307
+    },
+    {
+      "path": "patch/day_0714.sob",
+      "sha256": "2954a67236cfd93dfdb1ea7f8cb96f99320b1b8109bc32de32809ce193c82f1e",
+      "size": 117472
+    },
+    {
+      "path": "patch/day_0715.sob",
+      "sha256": "009bb7e353058c1c296607149f824d1574c348d3e49d18545f5ee2b0d517ba60",
+      "size": 118185
+    },
+    {
+      "path": "patch/day_0716.sob",
+      "sha256": "1cac80e0e9acb8029641c958504c7ef0dc5e3b4bf223e0a8c88a8f407216756e",
+      "size": 55321
+    },
+    {
+      "path": "patch/day_0717.sob",
+      "sha256": "ea88b7f1b8d78dd636bcf53c3f2b7985c367fb0c684d2e72a14cc6e9d0c517ef",
+      "size": 85349
+    },
+    {
+      "path": "patch/day_0718.sob",
+      "sha256": "184fa34b2e851e3827e7495203a8a91dba016122714f71aca0cfd3b7a26328f3",
+      "size": 22030
+    },
+    {
+      "path": "patch/day_0719.sob",
+      "sha256": "a051489a127fff39e6741ceb32d78da44b18bb77444da8f98b056c5dd9d2a605",
+      "size": 26978
+    },
+    {
+      "path": "patch/day_0719h.sob",
+      "sha256": "2051f89b074555f1961a9a9399bf98e4f6ecd1c616c695cbec18d37d6bfb9097",
+      "size": 156087
+    },
+    {
+      "path": "patch/day_0720.sob",
+      "sha256": "4e0a24db45afe2190f5588d7fdb26f0c6c014c15b608e86b3d29f55cc9daa545",
+      "size": 30728
+    },
+    {
+      "path": "patch/day_0721.sob",
+      "sha256": "c2df42b28efdc5fac917948985736ab45a1e90e048c8eb9906c02c5ad6e68eb3",
+      "size": 110445
+    },
+    {
+      "path": "patch/day_0722.sob",
+      "sha256": "65918eb12919b76277874a58fb9d98f37125a3eb24b382fb1fd2892eea018037",
+      "size": 32578
+    },
+    {
+      "path": "patch/day_0724.sob",
+      "sha256": "1c53e1eb8d52b217a97ef68e6ddf6b5ed8e6ac5bbd679ffbbb582253a95f62cf",
+      "size": 31145
+    },
+    {
+      "path": "patch/day_0725.sob",
+      "sha256": "79515ea029ae5f22259a9345b57fd128d6a8ebee0843e44754c5c643899b0161",
+      "size": 21116
+    },
+    {
+      "path": "patch/day_0726.sob",
+      "sha256": "93aeb99f74c37742225c3a0c7c3d29bd2eefcfe17480a0c714ed1d0419743cba",
+      "size": 43563
+    },
+    {
+      "path": "patch/day_0727.sob",
+      "sha256": "5645c1bf5d0059a0b8dc9d8e8d866d1073c353b2fdbb60e01b01b382ec82f9be",
+      "size": 60110
+    },
+    {
+      "path": "patch/day_0728.sob",
+      "sha256": "7112460f083914f77e6efe79a1fea70c20b43d7803c0d3e12fa94f417a70b4d5",
+      "size": 73591
+    },
+    {
+      "path": "patch/day_0728h.sob",
+      "sha256": "53f54eaeacd41f9c2255621945859acb4862f7d215e942818614b7975f47d043",
+      "size": 61426
+    },
+    {
+      "path": "patch/day_0729.sob",
+      "sha256": "4e78e4659c082b0ebcb78021410a53c2895b0de638561714b6bc7d34e9921869",
+      "size": 21462
+    },
+    {
+      "path": "patch/day_0730.sob",
+      "sha256": "f7366df15d653c52a5b7b64ac4e45d9ea52dc5a5d47b41cf688e0c26385b6c3d",
+      "size": 117856
+    },
+    {
+      "path": "patch/day_0731.sob",
+      "sha256": "871246cc5c691b3825abb4c3deea0ed5d4d8d1d9dbf3c1d8e9f99d1fd533bcc2",
+      "size": 47484
+    },
+    {
+      "path": "patch/day_0801.sob",
+      "sha256": "ae501b4d15ee4f9b54a4e8c1f23db4effba327cdce20605b84af8ad8cb3659a1",
+      "size": 4522
+    },
+    {
+      "path": "patch/day_0802.sob",
+      "sha256": "b79cd1de12b832ae002fcc725880e6d16f6fbe14a8f99fbd2f21552e8db8c053",
+      "size": 79406
+    },
+    {
+      "path": "patch/day_0802h.sob",
+      "sha256": "1cbdabe730d58d43d11a74a6534ad329716bb1278bbd66d9780c107ba59eedff",
+      "size": 89194
+    },
+    {
+      "path": "patch/day_0803.sob",
+      "sha256": "f6eb335f6562d7e18ec8d49a4b4e51d87c22e6a2e36e1d1a35066f7197483df3",
+      "size": 30704
+    },
+    {
+      "path": "patch/day_0804.sob",
+      "sha256": "ea666aff595161aa9ac7234c8e99548d22ee8db9bb9aa122f5e84c22925a9289",
+      "size": 53157
+    },
+    {
+      "path": "patch/day_0805.sob",
+      "sha256": "7b21dceadf4dd014a4b323baaaf87dab486d47a7d5367722e51b267f7a2a2460",
+      "size": 129866
+    },
+    {
+      "path": "patch/day_0806.sob",
+      "sha256": "7a96311b02c3d32c603f59bcf228e0eddc930dfbcba1c110ecc1b02ca3525c40",
+      "size": 42972
+    },
+    {
+      "path": "patch/day_0807.sob",
+      "sha256": "8cebc5ffd626460fe36c437b96d23402878d8aabe8adf15e495b636c9add8047",
+      "size": 54096
+    },
+    {
+      "path": "patch/day_0809.sob",
+      "sha256": "c3b4095e8b1ec8fb801babd6e095f8893970148ccb9467148fed6440cd1c52d3",
+      "size": 52262
+    },
+    {
+      "path": "patch/day_0811.sob",
+      "sha256": "228b74130d7bfb56fa1f50a0765b551cdad6f760eae4474abb707f1a3d5b2f52",
+      "size": 160551
+    },
+    {
+      "path": "patch/day_m06.elg",
+      "sha256": "ead0f277fe8742047b875cd5b02112705e1b6c6f11d22b3642c13144e528eeb7",
+      "size": 6267
+    },
+    {
+      "path": "patch/day_m07.elg",
+      "sha256": "786dd7d8c024a93de2b2ad937a0199a738966c8f647582661f92c24080a2d4a1",
+      "size": 6931
+    },
+    {
+      "path": "patch/day_m08.elg",
+      "sha256": "3330266db12e0338a0349b242ca76c479fd85b38881154841029f5abbf322545",
+      "size": 7147
+    },
+    {
+      "path": "patch/day_m09.elg",
+      "sha256": "2d066ce98f9cc92849af3fb2225b5f138721cf9d96e5e71037e0d176b70909c9",
+      "size": 6499
+    },
+    {
+      "path": "patch/day_w00.elg",
+      "sha256": "f824e459059baf9acdfd894a35d97f12982de6348e775868192d121f2700fe81",
+      "size": 2259
+    },
+    {
+      "path": "patch/day_w10.elg",
+      "sha256": "1c658afba3d7f9bea2276d40c39d7c2074759b68e1303106aad798c3483d722f",
+      "size": 2643
+    },
+    {
+      "path": "patch/day_w11.elg",
+      "sha256": "6f6e63797d103c0d3465674cb0bba878f0c58618ca3e0d2b9a88af034e70b521",
+      "size": 2643
+    },
+    {
+      "path": "patch/day_w20.elg",
+      "sha256": "5d323dd0c7d5f344be97fe4476a842b30b4ee95e4fb15f5222731af1579a6a5e",
+      "size": 2195
+    },
+    {
+      "path": "patch/day_w21.elg",
+      "sha256": "1f45293f4d5e438e3049d6a04723724d309a6603ff192876ebe3906670cd8251",
+      "size": 2195
+    },
+    {
+      "path": "patch/day_w30.elg",
+      "sha256": "98e6e4ee1ec2b59fef67dd758f67e5550c64a9e8d1a1c3e3660492b08e19912a",
+      "size": 2579
+    },
+    {
+      "path": "patch/day_w31.elg",
+      "sha256": "cf999d32347851f9aad810e77a397ff9db5a83db750c7dffeec8562b08bf552e",
+      "size": 2579
+    },
+    {
+      "path": "patch/day_w40.elg",
+      "sha256": "087cb15fdb42bfa138a4aec58176a64049be43a956cf01412f44b96c22a85c0c",
+      "size": 2259
+    },
+    {
+      "path": "patch/day_w41.elg",
+      "sha256": "8c79d991d061cd8a68144e2f3beb915368901c55e5d941a46b7123db63c95783",
+      "size": 2259
+    },
+    {
+      "path": "patch/day_w50.elg",
+      "sha256": "81e819447d2af260346102c390ff96b99084ad9359282f044319a8692785290c",
+      "size": 1579
+    },
+    {
+      "path": "patch/day_w51.elg",
+      "sha256": "32d6b7220d19a391b77fa5961aca260a03133823e432a4b846ef9bd6774f0028",
+      "size": 1579
+    },
+    {
+      "path": "patch/day_w60.elg",
+      "sha256": "664ab3dca962e9b29c90cc0889e3d6a9c578081251a4ac531e030b0a2478aa08",
+      "size": 2131
+    },
+    {
+      "path": "patch/day_w61.elg",
+      "sha256": "fa03c5ba6410065bb81205dc87351879a5dbaa9bcc305f5deabbb8549689883a",
+      "size": 2131
+    },
+    {
+      "path": "patch/end_asa.sob",
+      "sha256": "ec77fd8c4f3ed3adf999cb1b82c1646f9fc073d86cfe23b096aff594f0e3b9b5",
+      "size": 15709
+    },
+    {
+      "path": "patch/end_day.sob",
+      "sha256": "0ddaf7490a6231c5619408f0903de230fc5d4ae667d08290cb435647663b35e2",
+      "size": 88493
+    },
+    {
+      "path": "patch/end_kae.sob",
+      "sha256": "ff85458fd40c03d152df904ced406c6d9c629407172cf7048183238a7ea32c5b",
+      "size": 26056
+    },
+    {
+      "path": "patch/end_kar.sob",
+      "sha256": "eaea5c2e3b02adaae614af5e7a4c33f88e6688a7d8b0611c3fcebdb047213519",
+      "size": 44438
+    },
+    {
+      "path": "patch/end_kik.sob",
+      "sha256": "e06040872757be1d3ca1650d15e49684a006cf76953bcef271eee34bc39c7993",
+      "size": 30628
+    },
+    {
+      "path": "patch/end_lis.sob",
+      "sha256": "8ec9a5cc652fabab6fcd722152de3e900007f36b2422d18515ee8e974a187c0e",
+      "size": 23349
+    },
+    {
+      "path": "patch/end_may.sob",
+      "sha256": "efec308f4ec57031e23d556b95cc96b24b27610ceba8ddeb9057ce3cbc4b6405",
+      "size": 50410
+    },
+    {
+      "path": "patch/end_nad.sob",
+      "sha256": "051c1c028c8f5869bc4d4f63849ee5976ee4b8470962abf7a789a07a5ffde304",
+      "size": 56625
+    },
+    {
+      "path": "patch/end_ner.sob",
+      "sha256": "7cf59053709547887e9b0b4ab5ada2e526861fa57e66056383eab7420bf95a1b",
+      "size": 25720
+    },
+    {
+      "path": "patch/end_ner2.sob",
+      "sha256": "67832cc574a0288d86bae64f6d4faa16984808b1cb14c35aef38ee0cdee273b9",
+      "size": 66882
+    },
+    {
+      "path": "patch/end_pri.sob",
+      "sha256": "abfac11f6472384657ac94970b024f9b9de96d8bf9031ef094a0004910b916a7",
+      "size": 14924
+    },
+    {
+      "path": "patch/end_rur.sob",
+      "sha256": "da1d4c515a5fdd9ee0b0a63ec064ecf6e478551162dd00d4c1a7db4eefb2be58",
+      "size": 72138
+    },
+    {
+      "path": "patch/end_sak.sob",
+      "sha256": "71f31b79375c078499e901ad92ae3425231a98b77dc737e02530824f0b6ed2a0",
+      "size": 50710
+    },
+    {
+      "path": "patch/end_tub.sob",
+      "sha256": "a4d74959ceea223ce9e0d7ebb6412343b435aef1ffdc15f28ad77346f24a7aec",
+      "size": 29713
+    },
+    {
+      "path": "patch/eyecatch.sob",
+      "sha256": "55345648efc4729898321c4208b529a745130e89d43dca62f8ff0bf7f83b4c77",
+      "size": 18994
+    },
+    {
+      "path": "patch/fc_bg.elg",
+      "sha256": "e3d4f4d0b9f5cab906cd6c648d4b91abeeaa6ae43703698883251fd9a0f9328b",
+      "size": 1440127
+    },
+    {
+      "path": "patch/fc_c00.elg",
+      "sha256": "e87228f60756ccaeb4d7110d3c23643b7a9ed0d572fbe8b68c1f0cbd15a7ca4c",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c01.elg",
+      "sha256": "0c58cbcafe5eff15933cccb8af4f93c0d7880f0439a84faf1811046e411e7b28",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c02.elg",
+      "sha256": "199a82b2b1cad97577d8489269fccba88f41f1447eb4fb295cbe6571f1e081e6",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c03.elg",
+      "sha256": "b777be2fbd0c4ed415488e294a37b52113ee51b75373314a17e7d46aaac5b84a",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c04.elg",
+      "sha256": "b5292fdcaffe1307f16af993170664b280b7caab6befee6ba5220ee0e7eb5da7",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c05.elg",
+      "sha256": "a506ef2569e873624d6d74f437416f5593719531d2cb0acfb68369d181660103",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c06.elg",
+      "sha256": "fde708196d8e2b27ab330c51897ab82e0aad54cbf3a83079b272157fa2e40d66",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c07.elg",
+      "sha256": "3e187d5bad6e65cb742b8ed28cf680a3341e473648806bbba2248a084be3a2c8",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c10.elg",
+      "sha256": "7b6b36db85b3bcb912b6d5b97ce37408ddbfee4a274aa8b2f308b38054952c16",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c11.elg",
+      "sha256": "2f5e827140dea9304f30d0fe5b875bc85656063d94ad9c24a59ca19674292276",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c12.elg",
+      "sha256": "ca4393f51e79d811b54473415c61e5fa7dc609852345dffeb81154cd0e0d1f77",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c13.elg",
+      "sha256": "e7e2efb5f4f0aebf34e8d544f226a0efb1e2f9572cc042d0163fad9e0a79e957",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c14.elg",
+      "sha256": "2f97182838ca608f75db94bde24d94449f5d7a6aa4a3f7dc5aa369c49805f28e",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c15.elg",
+      "sha256": "4b45dfe0d05a566cdf0c1fcc792882ebbf8cc3ed3819e5bca96128efe327d436",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c16.elg",
+      "sha256": "8bbe9dc4d219505205be552a3cf8cb2be67ebda71e8491816d2147d8d5f28f73",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c17.elg",
+      "sha256": "c2de760a0187723b1cfec9135393ff6f4163e007963291345e83dd7e26b80241",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c20.elg",
+      "sha256": "31eb8e0c1d3b928f74b9142bd6c0883589489fb11a1bad4ae66249e7d7d718cc",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c21.elg",
+      "sha256": "42071d93664b0999faabb2f33815bc65eb58cfc20f506cfd2bfc4c6b204a391d",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c22.elg",
+      "sha256": "3383c00a6fbd8a9eb672d1da76cb0c2d47b7306dfd4173dcded5dd60d1793cbc",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c23.elg",
+      "sha256": "8d5b5d7e0f4c1ba3df8535540a2c35130af15925605717fa1a7c0c621ecdf108",
+      "size": 35171
+    },
+    {
+      "path": "patch/fc_c24.elg",
+      "sha256": "eb8e418beadf3af7b105b5c41b68f5b8f9bc7058cc29b6b8851b1149421166f9",
+      "size": 35171
+    },
+    {
+      "path": "patch/func_lib.sob",
+      "sha256": "68b48494abca596c003d35d1df60e08b1b99e2b6a9f2cd2676e345d842c40b2d",
+      "size": 288784
+    },
+    {
+      "path": "patch/gallery.sob",
+      "sha256": "cdae6bdbee447d063c610cfc38b19b5bbd0202c4422bfc25dfccca831533191b",
+      "size": 446730
+    },
+    {
+      "path": "patch/gameinit.sob",
+      "sha256": "9b548a51955b87dcd6e7c81be3e98e4ed3c2dca0454a88597cd1ba1344a80e72",
+      "size": 10983
+    },
+    {
+      "path": "patch/gamereset.sob",
+      "sha256": "8a57b453fc39ba04d813a26d51a1cfb08d9bae46c4f3db9187fd23cf676670bd",
+      "size": 3068
+    },
+    {
+      "path": "patch/gl_bg.elg",
+      "sha256": "b825fe8e00f77d4b270d97c1b9b70a5075c30548c718a4eaf7ae4a208891c195",
+      "size": 1440127
+    },
+    {
+      "path": "patch/gl_exit.elg",
+      "sha256": "e76f070dc47b0f230d2e4e887593289d5f0c20c9ba22a90bb5567cc2cba7724c",
+      "size": 40019
+    },
+    {
+      "path": "patch/gl_face.elg",
+      "sha256": "5b9908ec6d15c47667e11e59ef2068d934b8be97a695aefad6c09c78bea54e08",
+      "size": 53351
+    },
+    {
+      "path": "patch/gl_galry.elg",
+      "sha256": "c2e04b9024970acf79822c017587322a6f8a52b985020ffabefefd6f10e16b2b",
+      "size": 40019
+    },
+    {
+      "path": "patch/gl_music.elg",
+      "sha256": "ba0b515f4d378f28c1984aca5be15a22f3a38a3b3b76a42f0508e23c5b069738",
+      "size": 53351
+    },
+    {
+      "path": "patch/gl_name.elg",
+      "sha256": "60d44cbc9d380c1a7868fcee94cf351c33fd8afc8f8eaf5b4be6deea1d7e14fb",
+      "size": 228895
+    },
+    {
+      "path": "patch/gl_nbase.elg",
+      "sha256": "b0ee26b0317c5066a7f5238345783c6d3b09a7205e59e4742c3d9f779faadf35",
+      "size": 83451
+    },
+    {
+      "path": "patch/gl_pmv.elg",
+      "sha256": "a4f8cb40e1e606132ab960d0f665a7ef3bedafe8676d6db17f6e12cab615643c",
+      "size": 23455
+    },
+    {
+      "path": "patch/gl_psc.elg",
+      "sha256": "c46894b9390636fbd9cbd8e007f717fa91345645b8fcc9a0716efad58d0ebb1f",
+      "size": 24967
+    },
+    {
+      "path": "patch/h_asa1.sob",
+      "sha256": "bf737ee82b669a9c17cd1c495dee9bdf2fe432171deaa51823066c0a8341297c",
+      "size": 128650
+    },
+    {
+      "path": "patch/h_asa2.sob",
+      "sha256": "e86fba9d681bc465c91d7e23c6b12619a7df35abf2187d27eedbb1e91f75328a",
+      "size": 90261
+    },
+    {
+      "path": "patch/h_kae1.sob",
+      "sha256": "4783ce43c5f0cbaeb683dd2666deb17e523c82e666e1d4d1110f65790fb5377a",
+      "size": 82698
+    },
+    {
+      "path": "patch/h_kae2.sob",
+      "sha256": "0640880167a1e765092f71cc7e3f46872dcdcd873a59ba2ddd299831c2be4279",
+      "size": 112801
+    },
+    {
+      "path": "patch/h_lis1.sob",
+      "sha256": "e88f474720be8f228a0690bf0d2f54f5aa7a3a004fcf01ccee93a490b1a88d5d",
+      "size": 82614
+    },
+    {
+      "path": "patch/h_lis2.sob",
+      "sha256": "f7bbe953b583ad9fafac3803ebc1a31348269799d13e0a022836bfd1270b613f",
+      "size": 98050
+    },
+    {
+      "path": "patch/h_lis3.sob",
+      "sha256": "28679aff8ce2412a0cb1556d6669d4c6433e9adc6f71323d30e3ea208e07e9cc",
+      "size": 125661
+    },
+    {
+      "path": "patch/h_ner1.sob",
+      "sha256": "5c52d02b3b07c3d40dc45837cb44f9b3745b528771ed2c76569d37c54d37b142",
+      "size": 83194
+    },
+    {
+      "path": "patch/h_ner2.sob",
+      "sha256": "d11fdde650ae4b8429ba8c1def18c85e71dc87bbf7c70c0d42dbff5c3d1b4b9d",
+      "size": 131647
+    },
+    {
+      "path": "patch/h_pri1.sob",
+      "sha256": "0ca22057e85b148cf7b7e536733bb0777239130abb75f26e3cf599f97acff6db",
+      "size": 111806
+    },
+    {
+      "path": "patch/h_pri2.sob",
+      "sha256": "d2105b23307931dd6eee6f63d863c2e923745489327dd101d00f14d25252ebd4",
+      "size": 102807
+    },
+    {
+      "path": "patch/history.sob",
+      "sha256": "b2024edb0f88dedd64f3c866b2371ec96fdbc08454cb0719c842efaf12a080fc",
+      "size": 36595
+    },
+    {
+      "path": "patch/if_cancl.elg",
+      "sha256": "64de98b75f5d6801746f027a1e460a8a3ae542a952a5f6245a194283c7a24aec",
+      "size": 22819
+    },
+    {
+      "path": "patch/if_no.elg",
+      "sha256": "8ef3f17864659370492cd46358101b607dd2f6c3e1edddcd23b076f62aa9ed9b",
+      "size": 16819
+    },
+    {
+      "path": "patch/if_ok.elg",
+      "sha256": "26559afe6b7e761528fb0cce1018b97dbd923e67b082eb565fd211287f2ffba3",
+      "size": 22819
+    },
+    {
+      "path": "patch/if_ok2.elg",
+      "sha256": "1e10f004bf129fbba71e4bd51d0ebff680a1b319961e53aaf6782aa897a1515d",
+      "size": 16819
+    },
+    {
+      "path": "patch/if_yes.elg",
+      "sha256": "c766bb73b0b9a773857a7f3c0e69c411c471753559c123ec3ba7289a7309d1a3",
+      "size": 16819
+    },
+    {
+      "path": "patch/kae_0808.sob",
+      "sha256": "c60f073f8fd2c0eb55dd56c6e1881fb6b7cf1ae305f61c6fea03a4c4da60d88c",
+      "size": 37471
+    },
+    {
+      "path": "patch/kar_0723.sob",
+      "sha256": "b2b1f4ab462c43e2995f0a4242bf290b81f4bd892bb3592a635595ae5933a195",
+      "size": 33925
+    },
+    {
+      "path": "patch/kar_0915.sob",
+      "sha256": "c1f9b42cf030a9e3de3ac649bd62ec22fc4b9be99c4cca2fd47ef95a04d08bf4",
+      "size": 83237
+    },
+    {
+      "path": "patch/kar_0918.sob",
+      "sha256": "7f848cf081bf9ee80e491cfd0f980152ab7e1db9d3041b1145d0a0083ee5757c",
+      "size": 43297
+    },
+    {
+      "path": "patch/kar_0918h.sob",
+      "sha256": "ba2d57fb8a7d1d2e6924d366e3fc72f06a28f521a1adc1c8f795fb5227fe71d8",
+      "size": 141221
+    },
+    {
+      "path": "patch/ld_bg.elg",
+      "sha256": "ee0ae60c0bfd4b022adf01f72792466b23a12772d4f9f077ed09a770b72b9f2a",
+      "size": 1440127
+    },
+    {
+      "path": "patch/ld_chk.elg",
+      "sha256": "eeff3f233ae372dd4c23c9308ead0506e148a12a25ec8d6b9cd1cd4961ba328f",
+      "size": 122791
+    },
+    {
+      "path": "patch/ld_copy.elg",
+      "sha256": "9b07815503c00722c84c36305b8194a18664ba9feb170bf9ad2c65cee26bed4f",
+      "size": 49523
+    },
+    {
+      "path": "patch/ld_data.elg",
+      "sha256": "2b816c7414f07643b3f036df74257965d9e17cdfa9e561f9f00fad57d68da16a",
+      "size": 370575
+    },
+    {
+      "path": "patch/ld_del.elg",
+      "sha256": "f072cb6dc5117657e53abeb1f341d22970068b5ee0414326687d4bfc32892f5e",
+      "size": 49523
+    },
+    {
+      "path": "patch/ld_memo.elg",
+      "sha256": "30e5cdb4dbba07a93544f08f07024eef26db2b9c8019c1dd934787ae46c69a57",
+      "size": 6748
+    },
+    {
+      "path": "patch/ld_mes0.elg",
+      "sha256": "497cea5c340f17a97cf54fb4c74728ea64f034ae47d1f31cd2813b3a8b3d1296",
+      "size": 29643
+    },
+    {
+      "path": "patch/ld_mes1.elg",
+      "sha256": "17b73c44176878ff943f5de5077cd22d1789854c8d3a612397bd32298fa122c4",
+      "size": 22283
+    },
+    {
+      "path": "patch/ld_mes2.elg",
+      "sha256": "cfaf48ae9fd6f85ec7ad1415daec7ef521dbc5841c1766c080a717462ea3d640",
+      "size": 27803
+    },
+    {
+      "path": "patch/ld_mode.elg",
+      "sha256": "1c849ff4ba6a414f1076dea589796ef97d9956688c55a526eca5bb79b11dcc5c",
+      "size": 49523
+    },
+    {
+      "path": "patch/ld_pgat.elg",
+      "sha256": "9f16a3ee77a3bb12a2bf5d503a1c9b630a84647a848575bcc8e3924e3663ed03",
+      "size": 22419
+    },
+    {
+      "path": "patch/ld_pgqk.elg",
+      "sha256": "067379b65bc34370cfa3721e958a7695386eecd94d36e7b2bc0ed73d8425da90",
+      "size": 22419
+    },
+    {
+      "path": "patch/ld_ret.elg",
+      "sha256": "c6d624355f6e53ecd614d8d13ae9f2fc298dc244a1ab14ea0d12b0f293171341",
+      "size": 49523
+    },
+    {
+      "path": "patch/ld_thum.elg",
+      "sha256": "376a2ff45f713b37944a95f8c1801dab0ed98f113616d493945ab629bf94e98a",
+      "size": 22516
+    },
+    {
+      "path": "patch/lis_0718.sob",
+      "sha256": "d045c52ddc629ab856ff6001a8f590bacd69c7079499672f9028878edfdc8aa8",
+      "size": 32882
+    },
+    {
+      "path": "patch/ll_app.inf",
+      "sha256": "48fad735fd3fde26a957f7fade5e1b5484896ec3012684effa1ee8e0014d836c",
+      "size": 101
+    },
+    {
+      "path": "patch/ll_app.sys",
+      "sha256": "66f93803063c87e2699e094192e42f133995d3bb4689679c488fde5bddbfdbd1",
+      "size": 25
+    },
+    {
+      "path": "patch/logo.sob",
+      "sha256": "cbd0deb537a2647cb2f53ad62604e75bba513294bb644b979a25eceadf7e9d24",
+      "size": 4600
+    },
+    {
+      "path": "patch/main.sob",
+      "sha256": "2b405838727d472085fc0ed47c8caf394ad430d62c2d0934ac9e6d344d18a70d",
+      "size": 4593
+    },
+    {
+      "path": "patch/may_0913.sob",
+      "sha256": "f25d73e7063d29eeed1c894746c8a467985e5a15723ec175a9fdf3dd5179ee29",
+      "size": 97512
+    },
+    {
+      "path": "patch/may_0918.sob",
+      "sha256": "6e3e221e4c1d0f4cbd29ac703e8ecba4b2f8e91c6efb566024025e5ae8f8ea82",
+      "size": 41047
+    },
+    {
+      "path": "patch/may_0918h.sob",
+      "sha256": "38bcc33ba4f0c119b1363235055afd7a36068906b55b20f70e1fe93561151c70",
+      "size": 95065
+    },
+    {
+      "path": "patch/mc_bg.elg",
+      "sha256": "75008ca32fa06784d35f26cfde5145da83d50903b15633c2ff38c4722965a6c9",
+      "size": 1440127
+    },
+    {
+      "path": "patch/movieplay.sob",
+      "sha256": "56a4e872818394db5c1dbebff4399d512787256a5f32524a1c63a9c347faeb98",
+      "size": 4660
+    },
+    {
+      "path": "patch/musicmode.sob",
+      "sha256": "5db894b5eab1b1096d8485ced946921f2d02a7bc5236df9ba07dae362133b0aa",
+      "size": 26679
+    },
+    {
+      "path": "patch/nad_0714.sob",
+      "sha256": "ec9313f23272a1159aefd7ebb6e5ec8e13ed7d58b9e13230691d200bc112c74c",
+      "size": 11924
+    },
+    {
+      "path": "patch/nad_0716.sob",
+      "sha256": "f3bb3fac40181084a86b7bb0dd717689702ff858d83ffe3d07e3cb7312e4fa41",
+      "size": 22665
+    },
+    {
+      "path": "patch/nad_0718.sob",
+      "sha256": "76308efb05afcabef1ef77fbfb5297eb0e3fa1681db2b768b5a87d70216d51b1",
+      "size": 56214
+    },
+    {
+      "path": "patch/nad_0720.sob",
+      "sha256": "97db593d548e0ad99e97b9c3632ec13c068bb1beb47c19b0d00812d3aafca431",
+      "size": 24401
+    },
+    {
+      "path": "patch/nad_0722.sob",
+      "sha256": "6900628d1f89b7058434eb41f3e7555222ed476c5606d787de34435bd4d11432",
+      "size": 59011
+    },
+    {
+      "path": "patch/nad_0723.sob",
+      "sha256": "1047c2d5f3d091f476b8ecd82ea92f48aea3c8278e27edcb227121846aff9253",
+      "size": 12381
+    },
+    {
+      "path": "patch/nad_0724.sob",
+      "sha256": "f5f96467d63487eec15c89a30af33e0741e014ccb8500051bf7d7bbd555fb274",
+      "size": 33420
+    },
+    {
+      "path": "patch/nad_0724h.sob",
+      "sha256": "8142b9f799f3a27795404a84d203f32468f11adbac281b7873f44cc84621f2f6",
+      "size": 86316
+    },
+    {
+      "path": "patch/navel03.sob",
+      "sha256": "e1086d9164713e67d00b96d273bb51aa968812638642f1f2f1565b3ba25a71fd",
+      "size": 2567
+    },
+    {
+      "path": "patch/ner_0726.sob",
+      "sha256": "bf348bfd0fd6d30ca5e70911bf90e7675fac42980c4a1db859f8bc6b05373b51",
+      "size": 61249
+    },
+    {
+      "path": "patch/pri_0911.sob",
+      "sha256": "1b60dfecc9d7087f615897517d20b8014698a7a8fbc38a8e2697d36647032303",
+      "size": 15231
+    },
+    {
+      "path": "patch/rur_0619.sob",
+      "sha256": "f90397f305a442b47583a06dc10a5bb8712907a7ff35ce068b076554d0be8e84",
+      "size": 80285
+    },
+    {
+      "path": "patch/rur_0626.sob",
+      "sha256": "fdbe7d2ccd36e56a0db2dfc223e8bab7291e3de6f94fc72ceae07d82bdf5de61",
+      "size": 121668
+    },
+    {
+      "path": "patch/rur_0708c.sob",
+      "sha256": "8d2e96afe69b681c6630767e16ac7f6dc09751a2b4bd366f0540c7e646d4f5b0",
+      "size": 23034
+    },
+    {
+      "path": "patch/sak_0614.sob",
+      "sha256": "13afc3accf3fdd46a68759c7fe0c523a4ed43a7c4e310c252488e8ffcf2ac4e8",
+      "size": 28666
+    },
+    {
+      "path": "patch/sak_0619.sob",
+      "sha256": "885d80bbc0c3e3afe8a13c37a663e2b818f39a8d0cadf9a510cd71f4032af19a",
+      "size": 63505
+    },
+    {
+      "path": "patch/sak_0623.sob",
+      "sha256": "195e100d0b5d4ef82dc3b9024c6fee46d382534d3da6de337b63cc5c11dded5c",
+      "size": 45524
+    },
+    {
+      "path": "patch/sak_0624.sob",
+      "sha256": "093aee66af06c5efa843796b13ad7a0999e3bf889071b8695e4e7e919402f226",
+      "size": 28872
+    },
+    {
+      "path": "patch/sak_0627.sob",
+      "sha256": "93824faf8e2d48683f607e6f3a310783cbee2ff7f0d4271732f241883fc70827",
+      "size": 50076
+    },
+    {
+      "path": "patch/sak_0630.sob",
+      "sha256": "cc3133790e000a76cd3b58ffcee0e411b4d8f05f9bdd8f0d4a39c616d171fbdb",
+      "size": 54614
+    },
+    {
+      "path": "patch/sak_0702.sob",
+      "sha256": "303da17691c9bded5ebd9fc989d09328891003a0f9127b143a5c914285eec94d",
+      "size": 71682
+    },
+    {
+      "path": "patch/sak_0703.sob",
+      "sha256": "c8dd3e301ff48e47bde590a6726c1526c4afd948e209d256db54ee2535cb38f2",
+      "size": 50301
+    },
+    {
+      "path": "patch/sak_0704.sob",
+      "sha256": "8c1cd46d89e7670e8799ae13ca0ca4644798c60e8be619b3390332f7d36343dc",
+      "size": 37340
+    },
+    {
+      "path": "patch/sak_0705.sob",
+      "sha256": "d269660724ac33f6e13823481f1ae6c0e33f15161d2080180135a2a59b919368",
+      "size": 34801
+    },
+    {
+      "path": "patch/sak_0708.sob",
+      "sha256": "2e27143b93eef549f2f5624797fc2d14d90efdf65f9db635ea172f0ca0c9e120",
+      "size": 19078
+    },
+    {
+      "path": "patch/sak_0709.sob",
+      "sha256": "6ed2bb7415e84ab0b3283ed5e41acb427d6b028361b2e531fdbba6b0275281b9",
+      "size": 75319
+    },
+    {
+      "path": "patch/sak_0710.sob",
+      "sha256": "891dcfc66cc5f8c172b523eaa4e24836ebd69a1b0d206bc01b6b1afa040e2de5",
+      "size": 20473
+    },
+    {
+      "path": "patch/sak_0711.sob",
+      "sha256": "c0a4ed7356c61b14fcac747f43ebfc271b8174d6db396d24e941ca4ba9c7e8f1",
+      "size": 84521
+    },
+    {
+      "path": "patch/sak_0714.sob",
+      "sha256": "1b313feaa866cf6f6184d098b479438322779025a0e1ba4b11b13045a80622b2",
+      "size": 21573
+    },
+    {
+      "path": "patch/sak_0716.sob",
+      "sha256": "c874b8425fea397c44320eaae81c8ec20969b34c9b313087b920ad640a70f553",
+      "size": 4710
+    },
+    {
+      "path": "patch/sak_0717.sob",
+      "sha256": "b1471e5dd55b2285ff6ec6ba25c8daa9540561a8fc07f8ab4dd7c05015f99010",
+      "size": 57053
+    },
+    {
+      "path": "patch/sak_0719.sob",
+      "sha256": "45b2d87212960ce6302bcfc5887891ed8c22afc8ebd7a90b2e9ec74baa7b143a",
+      "size": 15657
+    },
+    {
+      "path": "patch/sak_0720.sob",
+      "sha256": "07d1ab4a059b46c53397ce6e86c1821e0c4c539de086ca92e7f9962f9447f20f",
+      "size": 96566
+    },
+    {
+      "path": "patch/sak_0721.sob",
+      "sha256": "1553c7dbb0d77bb3206cd2469d0337db06a1a9a19bcb5578952f02e7196b4256",
+      "size": 78381
+    },
+    {
+      "path": "patch/sak_0722.sob",
+      "sha256": "72927cb79ecc95ff2edaa79ba2a6a282cf3c0b745af8179cc3d71a977fab9ee2",
+      "size": 12244
+    },
+    {
+      "path": "patch/sak_0722a.sob",
+      "sha256": "74f49431442b3634b8fdea58fb84d9257737aaaa6d9b24f05b9d3e9f0579c9e4",
+      "size": 68556
+    },
+    {
+      "path": "patch/sak_0723.sob",
+      "sha256": "ab81e2c1789ea2c466be1941d76b88dcfa6750a04b6651a0319812a54b2d7378",
+      "size": 61972
+    },
+    {
+      "path": "patch/sak_0724.sob",
+      "sha256": "0c1206026aefe0653c0fb55f4cdc727be0935c3467138562592fcbd99a2c3a2f",
+      "size": 34885
+    },
+    {
+      "path": "patch/sak_0725s.sob",
+      "sha256": "7804b906878a3a30a4b6e4e8432b0ab5770a43a4224a6ea3598da16afb414f6b",
+      "size": 64249
+    },
+    {
+      "path": "patch/sak_0726.sob",
+      "sha256": "4080804c64b66ba14fddc922ad66ba6ee938c1257274404a6e4926d71cf9b309",
+      "size": 71919
+    },
+    {
+      "path": "patch/sak_0727.sob",
+      "sha256": "18980af49c4697dfbd692dd933bd7c74ba23628e7be95350a2d13976442b945b",
+      "size": 55388
+    },
+    {
+      "path": "patch/sak_0728.sob",
+      "sha256": "a759374bc077d4f7cf76b48204a98cdbbfcb4c680ed64481f42d7c8e31de0410",
+      "size": 55999
+    },
+    {
+      "path": "patch/sak_0729.sob",
+      "sha256": "e09acc6848e39b4f45ed3c8cec94bb9bc12c102c4f8448f2df9d7f189e276087",
+      "size": 56721
+    },
+    {
+      "path": "patch/sak_0730.sob",
+      "sha256": "f02dd53376de49627e7d232ddc49a1bffc877fce5a02834ed126c7a517b6f616",
+      "size": 86684
+    },
+    {
+      "path": "patch/sak_0731.sob",
+      "sha256": "24bae372e7da5707e361db294693adf5dee12e61bfe971966aea3972926493aa",
+      "size": 39256
+    },
+    {
+      "path": "patch/sak_0801s.sob",
+      "sha256": "acc59e7fe4e041131abac78de608386de066c5c41e9495d82a44d3330258d4f3",
+      "size": 26333
+    },
+    {
+      "path": "patch/sak_0803.sob",
+      "sha256": "d55aba4e6d0f0b36a0e2795435e6cddf5e1e1c3e9c0e60c248b99a34d38e93c8",
+      "size": 21722
+    },
+    {
+      "path": "patch/sak_0804.sob",
+      "sha256": "8e0f3081b51afe906dbcefdc0a426347561b91396778040d65c5840837087c3d",
+      "size": 45150
+    },
+    {
+      "path": "patch/sak_0805.sob",
+      "sha256": "1f4dd072e2f6a4201c271f66be6d534a8d45b8376708143fcfad52aed8fbf479",
+      "size": 123768
+    },
+    {
+      "path": "patch/sak_0806.sob",
+      "sha256": "291ba6e7a10514f87184b693ff88dd16e785f387b62ad3289ecc1cd3045212f5",
+      "size": 53308
+    },
+    {
+      "path": "patch/sak_0807.sob",
+      "sha256": "8fb57fce125233026790d7c30fad420c133455d2289396d3e7065cfc3ec2891e",
+      "size": 117793
+    },
+    {
+      "path": "patch/sak_0807h.sob",
+      "sha256": "9df98cf1680d3eef4664f104450358338545e3542b31cb6691a1fbab45716167",
+      "size": 60991
+    },
+    {
+      "path": "patch/sak_0811.sob",
+      "sha256": "89c2af49d201b0894377d93b6279c0b4a40ae4cff6f08d741fb4df79cc260aca",
+      "size": 34551
+    },
+    {
+      "path": "patch/sak_0817.sob",
+      "sha256": "3b6a9ec0ab2287019066c4a4eab83175a632615aa20226c230cb7fca2f893a8e",
+      "size": 65615
+    },
+    {
+      "path": "patch/sak_0817h.sob",
+      "sha256": "03921988150436b9a99d8ece806bcc6f8c8c996074059e14658c0344f04d1093",
+      "size": 123106
+    },
+    {
+      "path": "patch/sak_0818.sob",
+      "sha256": "49f79de9cb1f218bb8c3de008e800df485cfbb8ee4630145c86a87acdc06ca85",
+      "size": 30182
+    },
+    {
+      "path": "patch/sak_0818h.sob",
+      "sha256": "dd39c474bcbb7bfa852df71d3a092cdc63f97cbb3b6b5b26cbc271623b2de266",
+      "size": 65673
+    },
+    {
+      "path": "patch/sak_0819.sob",
+      "sha256": "81408aa6ac421437f332408281785e5fb693e45c289608fa6e87d5a86d512b7d",
+      "size": 38642
+    },
+    {
+      "path": "patch/sak_0823.sob",
+      "sha256": "455da278f2a30cdd255cb79a10b29080cf8a11abd10fedf7ba5b0a674ddaa053",
+      "size": 32170
+    },
+    {
+      "path": "patch/saveload.sob",
+      "sha256": "45d4defed8d23bdfb10163ff6ccb0a1ee8d9aaf0237870cf822024979d6f5902",
+      "size": 76179
+    },
+    {
+      "path": "patch/sm_auto.elg",
+      "sha256": "9954d3f22d9eacfc33c266ae1553eaedaecea56ec84190d6743bfe7401af6d4f",
+      "size": 127327
+    },
+    {
+      "path": "patch/sm_base.elg",
+      "sha256": "39d3654fa530ad6559f34f2b900d858df0b6118a802290bfc31af885c1503bf6",
+      "size": 247655
+    },
+    {
+      "path": "patch/sm_cfg.elg",
+      "sha256": "7954089ba138550795e7c192ec01a676be3ad341f6db0de941c7551bb14d6b75",
+      "size": 63671
+    },
+    {
+      "path": "patch/sm_end.elg",
+      "sha256": "0ae187aa6e22ab0410632379c7f9179c6098b42694c1ddcd589bc80c06bc482c",
+      "size": 63671
+    },
+    {
+      "path": "patch/sm_load.elg",
+      "sha256": "07ae0942706680de65f755a6650dffa3792940bfaa38c33f9daeeeceb4658219",
+      "size": 63671
+    },
+    {
+      "path": "patch/sm_log.elg",
+      "sha256": "a6559a2b8db55465118013d6a57083f4d9b66208ff1d0b126466274bf1b71997",
+      "size": 63671
+    },
+    {
+      "path": "patch/sm_ret.elg",
+      "sha256": "2fbc9394d31bd7192ba05a23b5dd6060c5e5e5f476301120c576581163f5e177",
+      "size": 63671
+    },
+    {
+      "path": "patch/sm_s_ret.elg",
+      "sha256": "2d83d41704db6630f4988a1dfd3e12ccdaae0e2bf65d15ffff2d17d4f8b4d473",
+      "size": 63671
+    },
+    {
+      "path": "patch/sm_save.elg",
+      "sha256": "43874baa2b410a2211f67b67ac516872d61c85e764e94e98621e36e5d4c8262a",
+      "size": 63671
+    },
+    {
+      "path": "patch/sm_skip.elg",
+      "sha256": "003e5a6c126c12af7431517ccb9e9279794cf9678a0bba1b3bd7ca47dacb6afb",
+      "size": 63671
+    },
+    {
+      "path": "patch/sm_title.elg",
+      "sha256": "5cfb448072e000339ebb229bbe2c0c4e306bd1d716e28ec648c98d806ea8880e",
+      "size": 63671
+    },
+    {
+      "path": "patch/sm_win.elg",
+      "sha256": "69f5ebd29fd4b6998411ece4d56683685ade6ae049de3e59bc24d2dcd79f7dd5",
+      "size": 63671
+    },
+    {
+      "path": "patch/sob_init.dat",
+      "sha256": "64e58fc10c4805460e0b1bcdc04dbe695934d668eaa84eef5e6f416aa678f2e1",
+      "size": 5870
+    },
+    {
+      "path": "patch/sr_00.sob",
+      "sha256": "ed1bedb5566c896f7d7ff1534820a0b9748c47284282091c7159b373de5d7856",
+      "size": 58033
+    },
+    {
+      "path": "patch/sr_01.sob",
+      "sha256": "3f84a12411d4159f7de5e39f97478efcd1ccf47169bb12bbe3029f8eaec54fbc",
+      "size": 58033
+    },
+    {
+      "path": "patch/sv_bg.elg",
+      "sha256": "acdecd4026c3896a16bacd6a7cb53d1804ad4d7780c2643fbcda9c35ba2e8641",
+      "size": 1440127
+    },
+    {
+      "path": "patch/sv_chk.elg",
+      "sha256": "47964f8caefc880406a072a0742724905fc89b3f44bbebf00a924850b58e5251",
+      "size": 122791
+    },
+    {
+      "path": "patch/sv_copy.elg",
+      "sha256": "245c489eacc1582035744b18a46ff2f8b3d65e7c11a5b1c6ef74cc9b2e00f871",
+      "size": 49523
+    },
+    {
+      "path": "patch/sv_data.elg",
+      "sha256": "949a1fbf7fc2f6fa2678ae3a71c8f385604ce3a2d0eb34460d4464cfe85547fa",
+      "size": 370575
+    },
+    {
+      "path": "patch/sv_del.elg",
+      "sha256": "ef5e07a82a3010c640f5d510fcd51f73e5e85dfde859f93cb0d86df1f9c247e4",
+      "size": 49523
+    },
+    {
+      "path": "patch/sv_memo.elg",
+      "sha256": "7a5983ce966d5ee992ef464b991a62d8f0f1af477a0c578f1c61f6f65b2f2474",
+      "size": 6748
+    },
+    {
+      "path": "patch/sv_mes0.elg",
+      "sha256": "497cea5c340f17a97cf54fb4c74728ea64f034ae47d1f31cd2813b3a8b3d1296",
+      "size": 29643
+    },
+    {
+      "path": "patch/sv_mes1.elg",
+      "sha256": "17b73c44176878ff943f5de5077cd22d1789854c8d3a612397bd32298fa122c4",
+      "size": 22283
+    },
+    {
+      "path": "patch/sv_mes2.elg",
+      "sha256": "cfaf48ae9fd6f85ec7ad1415daec7ef521dbc5841c1766c080a717462ea3d640",
+      "size": 27803
+    },
+    {
+      "path": "patch/sv_mode.elg",
+      "sha256": "65606495037f38690ccc8bad588f27bbfe6d9d7ca1e0deb9b7fa8e08b9a7ea0d",
+      "size": 49523
+    },
+    {
+      "path": "patch/sv_new.elg",
+      "sha256": "3b66958d9ad5fe13d42047cf36a6fa2988eb6198742dae12827422eee3eebde2",
+      "size": 3043
+    },
+    {
+      "path": "patch/sv_pgat.elg",
+      "sha256": "77b6bb27220c302cd7875fec1c6045aef4628e33aaa814d547b7a336681850be",
+      "size": 22419
+    },
+    {
+      "path": "patch/sv_pgqk.elg",
+      "sha256": "c93d6f4c67293c9c9005743eaebbd5a8f00f3a0ac8f6fa2b21687f11362d062d",
+      "size": 22419
+    },
+    {
+      "path": "patch/sv_ret.elg",
+      "sha256": "2dc74bb69a76c791e60f0bec618bfe079aba6cf80c690879f5f35b3c6cb950bb",
+      "size": 49523
+    },
+    {
+      "path": "patch/sv_thum.elg",
+      "sha256": "ace7a1e16d3646003296dc2a0ffea761e26ba87c116d754fb1c042af332ea717",
+      "size": 22516
+    },
+    {
+      "path": "patch/t1_bg.gmp",
+      "sha256": "634b8184a9217382a98c11710c1fe748cfefe84b5a45a4447ce102c0b0222b29",
+      "size": 169
+    },
+    {
+      "path": "patch/t1_cfg.elg",
+      "sha256": "c1a24b6138fa498943f1e3ca211eeb720c5f6b6e750a96167ed58d0b31d300af",
+      "size": 103855
+    },
+    {
+      "path": "patch/t1_exit.elg",
+      "sha256": "71560e26d1016ec234da15479c14ca43e20320b6a06cc89a2e3f949cfb10db5e",
+      "size": 64535
+    },
+    {
+      "path": "patch/t1_galry.elg",
+      "sha256": "18b4bde74eb10d80ca06296420985c316c0b69f9046189cd1a0a440eaa75e9ec",
+      "size": 83667
+    },
+    {
+      "path": "patch/t1_load.elg",
+      "sha256": "41d7e50c6a8229ad084402de634e4b99909d97bd143da43ddf3d3373937f9705",
+      "size": 120991
+    },
+    {
+      "path": "patch/t1_music.elg",
+      "sha256": "fee4c27cff0f678d3961b9b39615d690a18d58e4b779f3bd6bc1b11d8d6d3dac",
+      "size": 70083
+    },
+    {
+      "path": "patch/t1_start.elg",
+      "sha256": "3a9ff20846f9bc259c050d66dadef77393c4348d4fbc45380c20c8e6400b4113",
+      "size": 78651
+    },
+    {
+      "path": "patch/t2_bg1.gmp",
+      "sha256": "62bc5cdeaeb0983224c6733e5e82c50e56e07ae8e783088d3dd2bf5a498a0305",
+      "size": 171
+    },
+    {
+      "path": "patch/t2_bg2.gmp",
+      "sha256": "6188fca387cbb8f41cbee987d216e6f16d68c9c53ba1db5d18c1a77e7f6155f5",
+      "size": 171
+    },
+    {
+      "path": "patch/t2_cfg.elg",
+      "sha256": "799e144898266c91541ce3f29825a19b13986ae12fd6bbabe4adeadbb528ec73",
+      "size": 101551
+    },
+    {
+      "path": "patch/t2_exit .elg",
+      "sha256": "ba8c377e7f327abb4a270c668cd6990f0056bb6483965ac9af1fe5910f150e69",
+      "size": 64055
+    },
+    {
+      "path": "patch/t2_galry.elg",
+      "sha256": "22add89c10f98890e22b7f0daa93f95afd4e741453c2eedac6b2bfb1135d6ec1",
+      "size": 96687
+    },
+    {
+      "path": "patch/t2_load.elg",
+      "sha256": "2c85c54a72a35eb5f05a8b3c8a9aed1f27a5cd01c484b276c2246140ec1abb5f",
+      "size": 117751
+    },
+    {
+      "path": "patch/t2_music.elg",
+      "sha256": "999af600ee15938ce18677d113110324589efae384237aee41159fef8a92e241",
+      "size": 72387
+    },
+    {
+      "path": "patch/t2_start.elg",
+      "sha256": "e9f1b61581638c1c79d28313706dfefadf4b8d65754c36e1354464191405bb3f",
+      "size": 71307
+    },
+    {
+      "path": "patch/title.sob",
+      "sha256": "d4b8a211a9825b50dae26ca56c2413379d3ccbd45180625054bf3b3594dabb51",
+      "size": 51351
+    },
+    {
+      "path": "patch/title2.sob",
+      "sha256": "31faa0bde3ba620d75121b81b7343a35a25e98c87c8fd7fc86ccdb8977324310",
+      "size": 45456
+    },
+    {
+      "path": "patch/to_versia.ini",
+      "sha256": "8d4fd133d4bf9c430730c5d453621e11f6dff6f12931c444552aae208d035a58",
+      "size": 7
+    },
+    {
+      "path": "patch/tub_0720.sob",
+      "sha256": "708009600e30fec3739232ee1ed9c8d5b60d72c1e5a7dd81ee2a6118eea73049",
+      "size": 48390
+    },
+    {
+      "path": "patch/tub_0721.sob",
+      "sha256": "77738f272d16be8017820c12b08ac9a03f15917a2ec3ed609b48de9f2127da9f",
+      "size": 55118
+    },
+    {
+      "path": "patch/tub_0722.sob",
+      "sha256": "0511fc8a1fbf68299051c6278761a7560c009b97b9dcc723687b89dc380a8813",
+      "size": 21054
+    },
+    {
+      "path": "patch/tub_0723.sob",
+      "sha256": "17ade36161283b1d86ef088f3df9656f2568f283436d987bb9e4e27a3c24d19e",
+      "size": 37684
+    },
+    {
+      "path": "patch/tub_0724.sob",
+      "sha256": "f3da12d88880d1dd424088dc7275f07c0be34fe23d933292ccea6ded07c4910c",
+      "size": 16480
+    },
+    {
+      "path": "patch/tub_0726.sob",
+      "sha256": "a63d2f0288f6f3f79294582292c0e8c46f8d5791b7de88a737076fbacc67226e",
+      "size": 52645
+    },
+    {
+      "path": "patch/tub_0727.sob",
+      "sha256": "f1c7719a3b0bd00c0cfd8d313919a775117dbe6540e79dfabda4f3e4014a60e1",
+      "size": 16124
+    },
+    {
+      "path": "patch/tub_0728.sob",
+      "sha256": "6fe4c76835097fdbd120a451380ebf4cb6cb0fa3376025027173d6f1c2eafb3f",
+      "size": 74418
+    },
+    {
+      "path": "patch/tub_0729.sob",
+      "sha256": "b550e974ef1419a7bb1fac400235d96c641c4224332eb405331f079e8aad4ce7",
+      "size": 56042
+    },
+    {
+      "path": "patch/tub_0730.sob",
+      "sha256": "9294076f292ae9fac76928b66cc99e0498557ce76b57b9062fcc5be9b9fb581e",
+      "size": 70026
+    },
+    {
+      "path": "patch/tub_0731.sob",
+      "sha256": "4fd1e92ee0615289a054e071108b2d37d3118414cf94d44ee1a09b2e99700412",
+      "size": 96120
+    },
+    {
+      "path": "patch/tub_0801.sob",
+      "sha256": "c36308f6243a9a6ffc1eda72f461b2db85f2d2b2dab1260406560c079cfb6f16",
+      "size": 25456
+    },
+    {
+      "path": "patch/tub_0802.sob",
+      "sha256": "39c52df56a223fd97b98de770fbeb5a3988b73d6d1ac7a629c5faa03fc49cbc6",
+      "size": 80375
+    },
+    {
+      "path": "patch/tub_0803.sob",
+      "sha256": "1d8cf5824b23f8d16e0563c50ce5d00e6ca4e40e9b0fb17a6737825459ed1971",
+      "size": 21585
+    },
+    {
+      "path": "patch/tub_0804.sob",
+      "sha256": "02b6c06ae35a7151aa19d086229cb76965ad19c853b26403f03c1d330de852b1",
+      "size": 25752
+    },
+    {
+      "path": "patch/tub_0805.sob",
+      "sha256": "87af327322fc952d8937401c12095fdd6a1bf2a2b049fe0ba962ee3846262d77",
+      "size": 69412
+    },
+    {
+      "path": "patch/tub_0808.sob",
+      "sha256": "cc50770854b03dc510e16d14641f67ce626595ddd2f45d61f4604a421461252a",
+      "size": 70181
+    },
+    {
+      "path": "patch/tub_0808h.sob",
+      "sha256": "15fa97449c4f1c9d719dddacef38cfd49e4502bb31bcc8c57ac3d64b57258110",
+      "size": 126080
+    },
+    {
+      "path": "patch/user_var.sob",
+      "sha256": "2f3dbf7f5edce7fccd1ad357ce1cd36cdf03cc710528bba31db84f4dc30f5908",
+      "size": 14254
+    },
+    {
+      "path": "patch/voiceinf.dat",
+      "sha256": "8b5e0a209f9ec1221cce76dfc6ccec6de1bde6f3d5e4bb76201d803b026d0caf",
+      "size": 726
+    },
+    {
+      "path": "shfl_ui_ru.dll",
+      "sha256": "19cebc3280888a29e43e516bed695b6b46aed9bfe4ebb1a27f5164dafdbc95f4",
+      "size": 30720
+    }
+  ]
+}

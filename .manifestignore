@@ -1,0 +1,8 @@
+*
+!/patch/
+!/patch/**
+!/.nashaversija/
+!/.nashaversija/**
+/.nashaversija/backup/
+/.nashaversija/work/
+!/shfl_ui_ru.dll

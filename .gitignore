@@ -58,3 +58,10 @@ Desktop.ini
 /SYS
 /re_SYS
 !shfl_ui_ru.dll
+!/ПроверкаОбновленийПеревода.exe
+/.nashaversija/backup/
+/.nashaversija/work/
+/TrnTools/Backups/
+/TrnTools/ManifestBuilder.exe
+/Обновить_Манифест.bat
+TrnTools/UpdateManifest.ps1

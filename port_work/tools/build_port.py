@@ -215,7 +215,18 @@ def apply_ui_strings(encoding: str = 'ru_f'):
     return ui_files, ui_rows
 
 
-def build_sob_scripts(encoding: str = 'ru_f'):
+def legacy_rows(path, ids):
+    rows = {}
+    for line in path.read_text(encoding='utf-8').splitlines():
+        match = re.search(r'<!-- id:([^ ]+) -->', line)
+        if match:
+            rows[match[1]] = html.unescape(line.split('|')[3].strip())
+    if set(ids) != rows.keys():
+        raise ValueError(f'Legacy row IDs differ in {path}')
+    return [rows[ident] for ident in ids]
+
+
+def build_sob_scripts(encoding: str = 'ru_f', legacy=False):
     OUT_SCR.mkdir(parents=True, exist_ok=True)
     metadata = json.loads(META_PATH.read_text(encoding='utf-8'))
     speakers = json.loads(SPEAKERS_PATH.read_text(encoding='utf-8')) if SPEAKERS_PATH.exists() else {}
@@ -225,7 +236,7 @@ def build_sob_scripts(encoding: str = 'ru_f'):
     for src in src_files:
         shutil.copy2(src, OUT_SCR / src.name)
 
-    updated_files = 0
+    updated_files = []
     updated_rows = 0
     updated_choices = 0
 
@@ -240,6 +251,11 @@ def build_sob_scripts(encoding: str = 'ru_f'):
         tl_rows = parse_draft_rows(draft_path)
         if len(mk_rows) != len(tl_rows):
             raise ValueError(f'Row count mismatch in {stem}: markup={len(mk_rows)} draft={len(tl_rows)}')
+        if legacy:
+            old = legacy_rows(ROOT / 'md_tables' / draft_path.name, [row[0] for row in mk_rows])
+            if not any(old):
+                continue
+            tl_rows = [previous.replace('–', '—') or current for previous, current in zip(old, tl_rows)]
         if not mk_rows:
             continue
 
@@ -302,12 +318,13 @@ def build_sob_scripts(encoding: str = 'ru_f'):
         struct.pack_into('<I', buf, base - 4, len(buf) - base)
 
         sob_path.write_bytes(buf)
-        updated_files += 1
+        updated_files.append(sob_path)
 
     ui_files, ui_rows = apply_ui_strings(encoding)
     print(f'SOB build done: {len(src_files)} total .sob in {OUT_SCR}, '
-          f'{updated_files} translated ({updated_rows} text rows, {updated_choices} choice rows), '
+          f'{len(updated_files)} translated ({updated_rows} text rows, {updated_choices} choice rows), '
           f'{ui_files} UI files ({ui_rows} UI rows)')
+    return updated_files
 
 
 def derive_script_keys():
@@ -476,7 +493,23 @@ def verify_lpk():
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--encoding', choices=['ru_f', 'cp932'], default='ru_f')
+    parser.add_argument('--nashaversija', action='store_true')
     args = parser.parse_args()
+    if args.nashaversija:
+        import tempfile
+        destination = ROOT.parent / '.nashaversija'
+        destination.mkdir(exist_ok=True)
+        checksums = {}
+        with tempfile.TemporaryDirectory() as work:
+            OUT_SCR = Path(work)
+            files = build_sob_scripts(args.encoding, legacy=True)
+            if not files:
+                raise ValueError('No legacy translation rows found')
+            for source in files:
+                shutil.copyfile(source, destination / source.name)
+                checksums[source.name] = hashlib.sha256(source.read_bytes()).hexdigest()
+        (destination / 'hashes.json').write_text(json.dumps(checksums, indent=2), encoding='ascii')
+        sys.exit(0)
     build_sob_scripts(args.encoding)
     build_lpk()
     verify_lpk()
